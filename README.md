@@ -1,6 +1,21 @@
-# Town_Hall
+<p align="center">
+  <img src="ASSETS/Town_Hall_banner.png" alt="Town_Hall" width="560"/>
+</p>
 
-The Orchestrator's office for HonestRepair Software: planning, to-dos & a working journal, kept by the Clerk.
+<h3 align="center">We keep the plan and the record, so the chair can always be filled.</h3>
+
+<p align="center">
+  The Orchestrator's office behind every HonestRepair product: planning, to-dos & a working journal, kept by the Clerk.<br>
+  <strong>HRProprietary Engine</strong> · <strong>HRConvert2</strong> · <strong>HRCloud3</strong> · <strong>HRProtect</strong> · <strong>ScanCore</strong>
+</p>
+
+<p align="center">
+  <a href="PLANNER.md"><strong>Planner</strong></a> ·
+  <a href="JOURNAL">Journal</a> ·
+  <a href="CHARTER.md">Charter</a>
+</p>
+
+---
 
 Town_Hall is non-binding. Nothing written here commits a team, overrides an SOP or approves a release. Decisions take effect in the records they govern: each product's own repository, status notes & CHANGELOG, & the quality records in [Purple_Team](https://github.com/zelon88/Purple_Team). Town_Hall holds the plan, the to-dos & the record of how the chair got there.
 
@@ -37,6 +52,7 @@ That is how a small team with almost no capital ships enterprise grade software 
 - [PLANNER.md](PLANNER.md): The docket of decisions awaiting the chair, the chair's own to-dos, the work sized to quota, what's blocked & on whom, & the calendar.
 - [JOURNAL/](JOURNAL/): One dated file per day, recording what happened, what the chair decided & why. Entries are never rewritten; a correction is a new entry.
 - [CHARTER.md](CHARTER.md): The Clerk's office, duties & limits.
+- [ASSETS/](ASSETS): The Town_Hall logo & banner.
 
 ## Ground rules
 
