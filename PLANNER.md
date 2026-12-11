@@ -2,15 +2,15 @@
 
 Non-binding. Kept by the Clerk, & the chair may strike anything.
 
-Last swept 2026-12-10, from Purple_Team at `8e9814e`, each product's default branch & tags, & the latest status notes. Updated 2026-12-11 for HOLD-0003 & the chair's candidates (D11). Purple_Team's records are linked here, not restated.
+Last swept 2026-12-10, from Purple_Team at `8e9814e`, each product's default branch & tags, & the latest status notes. Updated 2026-12-11: the chair's candidates (D11), then HRConvert2 v4.4.4 & v4.4.5 & HRCloud3 v1.1.3's re-inspection. Purple_Team's records are linked here, not restated.
 
 ## Where things stand
 
 | Product | Default branch | Newest tag | Canon it carries | Next |
 | :--- | :--- | :--- | :--- | :--- |
 | HRProprietary | v5.1.4, pushed 12/10 | v5.1.1 | Is canon | Tag v5.1.4 (D3). Reconcile the products' `ur` changes. |
-| HRConvert2 | v4.4.3 | v4.4.3 | v5.1.1 | v4.4.4, built 12/10, awaits inspection. |
-| HRCloud3 | v1.1.2 | None | v5.1.1 | v1.1.3, held by [HOLD-0003][HOLD-0003]. Its second delivery awaits re-inspection. |
+| HRConvert2 | v4.4.4 | v4.4.4 | v5.1.1 | v4.4.5, the canon sync to v5.1.4 with the renewals, passed inspection & is being released & tagged. |
+| HRCloud3 | v1.1.2 | None | v5.1.1 | v1.1.3 passed re-inspection & [HOLD-0003][HOLD-0003] is lifted. It awaits its push, then v1.1.4, its canon sync. |
 | HRProtect | v0.0.9 | None | v5.1.0 | Canon sync on Fable, after its open decisions (D6). |
 | ScanCore | Not read | v2.0.0 | n/a | No status notes in the Project, so the Clerk can't see its state. |
 
@@ -19,9 +19,9 @@ Last swept 2026-12-10, from Purple_Team at `8e9814e`, each product's default bra
 Every dependency approval given in 2026 lapses on 2027-01-01 ([R-001][risk]). Canon v5.1.4 carries the renewals, [WO-0003][WO-0003]'s batches A to D, & passed re-inspection. What's left is getting them to users: WO-0003 is done when the products have taken them & R-001 is closed.
 
 - **HRProprietary.** Its users on `'latest'` get the renewals when v5.1.4 is tagged. Under [SOP-005][SOP-005] that can be from about 12/17: a week on `main` with no new Major or Critical NCR, & a tested upgrade from tag v5.1.1.
-- **HRConvert2** is the only application with tags, so its users on `'latest'` get the renewals only in a tag. The path: inspect & push v4.4.4, build the canon sync, inspect it, push it, then tag it. With SOP-005's week, the sync has to be pushed by about 12/24 (D3).
-- **HRCloud3 & HRProtect** have no tags, so a push to the default branch before 01/01 reaches their users. HRCloud3's sync is v1.1.4, after v1.1.3. HRProtect's is a Fable bite from canon v5.1.0.
-- **MeshLab & PyMeshLab** aren't renewed, & the 3D Model pipeline lapses with them wherever current approvals are required. [WO-0007][WO-0007] replaces it. Until then, the pipeline's ABOUT document tells administrators so in a sentence. To be useful, that sentence has to reach them before 01/01.
+- **HRConvert2** is the only application with tags, so its users on `'latest'` get the renewals only in a tag. v4.4.5 carries all 72 renewed sections & passed inspection, so its tag gets them there.
+- **HRCloud3 & HRProtect** have no tags, so a push to the default branch before 01/01 reaches their users. HRCloud3's sync is v1.1.4, after v1.1.3's push. HRProtect's is a Fable bite from canon v5.1.0.
+- **MeshLab & PyMeshLab** aren't renewed. In HRConvert2, PyMeshLab is the one approval left to lapse, & the 3D Model pipeline with it wherever current approvals are required, until [WO-0007][WO-0007] replaces it. v4.4.5's installation note tells administrators so, as WO-0007 asks.
 - **Tool calibrations** lapse on 01/01 too, under [SOP-007][SOP-007], so January's releases would need recalibrated tools (D4).
 - [WO-0008][WO-0008] gives approvals one expiry rule & one clock, so every reader lapses an approval at the same moment ([NCR-0017][NCR-0017]).
 
@@ -31,10 +31,9 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 
 **D3. How the renewals reach `'latest'` before 2027-01-01**
 
-- Keep SOP-005's week: tag canon v5.1.4 from about 12/17, & push HRConvert2's sync by about 12/24, so its week still ends before 01/01.
-- Or let the renewals skip the week, as a security fix does, so a later push can still be tagged in time.
-- The Clerk recommends keeping the week & planning to it, & taking up the exception only if HRConvert2's sync isn't pushed by 12/24.
-- Blocks: the schedule for the next three weeks.
+- **HRConvert2's half is settled by v4.4.5's tag**, which the chair is cutting now.
+- Canon's half remains: tag v5.1.4 from about 12/17, after a week on `main` & a tested upgrade from tag v5.1.1, or sooner if the chair lets the renewals skip the week, as a security fix does.
+- The Clerk recommends keeping the week for canon. Nothing is gained by hurrying, & HRConvert2's users get the renewals from v4.4.5 either way.
 
 **D4. Tool calibrations given in December**
 
@@ -42,7 +41,7 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 - Blocks: registered evidence for January's releases.
 - **Deferred by the chair on 12/10:** the tool calibration can wait.
 
-**D5. HRCloud3 v1.1.3's seven decisions**, to confirm or reverse. They're listed in its status notes. The seventh is rule 6's reading for an Engine file's stamp ([NCR-0019][NCR-0019] item 3). Best settled before its re-inspection, since a restamp would need inspecting too.
+**D5. HRCloud3 v1.1.3's seven decisions**, to confirm or reverse, & its design freeze. They're listed in its status notes. The seventh is rule 6's reading for an Engine file's stamp ([NCR-0019][NCR-0019] item 3). The re-inspection passed & left both the seventh & the freeze to the chair. Best settled before the push, since a restamp would need inspecting again.
 
 **D6. HRProtect's open decisions:** 13 from v0.0.9 & 11 from v0.0.8, none answered in its records since 12/05. Best settled before its canon sync, so a Fable session doesn't spend quota waiting on them.
 
@@ -69,7 +68,13 @@ The chair's candidates, 12/11:
 - The Clerk recommends each product's canon sync first, as its own release, so the renewals reach users before 01/01 (D3). Then 1, the only candidate with a clock: from 01/01 the current Model pipeline warns on every request, & is refused where current approvals are required, until WO-0007 ships. Then 3, whose queue is already v1.1.4 & then Step 7. Then 2, when Fable quota is plentiful.
 - For 1: each new dependency needs an audit & the Owner's approval before the release that ships it, so the dependency chat can audit while the syncs run. Settle first whether meshlab2 counts as MeshLab under WO-0007, & whether it has a Linux release yet. xorriso is [WO-0004][WO-0004], Canon's, for the Archive pipeline & due before 2028-01-01, so it can ride along or wait. Blender is a big new parser of untrusted files, so expect the heaviest audit of the three.
 - For 2: SOP-004's canon-lag rule points at HRProtect, but at its sync from v5.1.0, not its UI. Canon's display plan puts the Engine's surfaces & a client-shell spike before any app adopts a UI, & no spike had run at its last revision. D6 comes first too.
-- Blocks: nothing until the inspections release.
+- Blocks: nothing now. Both inspections passed.
+
+**D12. HRConvert2 v4.4.5's open calls**, from its status notes
+
+- Whether HRConvert2's changed copies of Engine documents take `ur` ([NCR-0020][NCR-0020] item 5).
+- Whether the fault list's version becomes a placeholder the planter fills, which ends an edit each release & changes T-HRCONVERT2-013.
+- Whether the 47 never-audited dependencies get a fifth batch now, so `-v` stops showing NOT YET AUDITED before the Q1 triage. Nothing lapses meanwhile.
 
 **D10. Approving the quality system**
 
@@ -79,20 +84,22 @@ The chair's candidates, 12/11:
 ## The chair's own to-dos
 
 - [x] [NCR-0006][NCR-0006], Major: replace the convention list in the claude.ai Project instructions with a pointer to canon's `Documentation/CODING_CONVENTIONS.txt`. Done 12/10, & the Clerk checked it. The Purple Team closes the NCR once its document register lists the instructions as a controlled copy.
-- [x] Send HRConvert2 v4.4.4 & HRCloud3 v1.1.3 to release inspection under [WI-003][WI-003]. HRCloud3's came back as [HOLD-0003][HOLD-0003], & its second delivery awaits re-inspection.
-- [ ] After each push, give the product chat its commit, so its tool register can name it. [Purple_Team #25][PT25] waits on HRConvert2's, & [#38][PT38] on HRCloud3's.
+- [x] Send HRConvert2 v4.4.4 & HRCloud3 v1.1.3 to release inspection under [WI-003][WI-003]. Both passed, HRCloud3's on re-inspection after [HOLD-0003][HOLD-0003].
+- [x] Push & tag HRConvert2 v4.4.4. Done 12/11.
+- [ ] Push & tag HRConvert2 v4.4.5, then give the product chat its commit for [Purple_Team #44][PT44].
+- [ ] Push HRCloud3 v1.1.3, then give the product chat its commit for [#38][PT38].
 - [ ] Run HRConvert2's egress test on the dev machine, to close [NCR-0011][NCR-0011].
 
 ## The short straw, as the Clerk reads it
 
 By [SOP-004][SOP-004]. The chair rules.
 
-- **The limit on work in progress.** HRConvert2 v4.4.4 & HRCloud3 v1.1.3 are built & uninspected, so the next job for each is its inspection, not a build.
+- **The limit on work in progress.** HRConvert2 v4.4.5 & HRCloud3 v1.1.3 have passed inspection, so under SOP-004's limit of one uninspected version per product, each product's next build may start.
 - **1. Urgent.** No Critical NCR is open, & anything under embargo is the chair's to weigh privately. Two open bugs reached users: [NCR-0004][NCR-0004], Major, whose fix is [WO-0002][WO-0002], a Small job for Canon; & [NCR-0018][NCR-0018], Minor, in HRConvert2's documents. Beyond those, the pressure is the date, 2027-01-01.
-- **2. Canon lag.** HRProtect carries canon v5.1.0, four versions behind. HRConvert2 & HRCloud3 carry v5.1.1.
+- **2. Canon lag.** HRProtect carries canon v5.1.0, four versions behind, & HRCloud3 v5.1.1. HRConvert2 reaches v5.1.4 with v4.4.5.
 - **3. Neglect.** HRProtect again: its last status notes are from 12/05.
 
-So: WO-0002 & the two inspections first, then the canon syncs the deadline needs. HRProtect is the short straw on lag & neglect, but its sync spends Fable quota ([WI-002][WI-002]).
+So: the two pushes, then HRCloud3's v1.1.4 for the deadline, & WO-0002 when Canon has a Small job's quota. HRProtect is the short straw on lag & neglect, but its sync spends Fable quota ([WI-002][WI-002]).
 
 ## Work by quota
 
@@ -104,14 +111,13 @@ From Purple_Team's [work orders][WO] & open NCRs, sized for the quota in hand.
 
 ## Blocked
 
-- HRConvert2's next version waits on v4.4.4's inspection, & HRCloud3's v1.1.4 on v1.1.3's release from HOLD-0003, under SOP-004's limit of one uninspected version per product.
 - [WO-0006][WO-0006] waits on the chair (D8).
 - [NCR-0011][NCR-0011] waits on the egress test on a real host.
 
 ## Calendar
 
 - **From about 12/17:** canon v5.1.4 may be tagged (D3).
-- **About 12/24:** the last push a week's wait can still tag before 01/01 (D3).
+- **By 12/31:** HRCloud3's v1.1.4 & HRProtect's sync pushed, so their users have the renewals.
 - **2027-01-01:** 2026's dependency approvals lapse wherever they haven't been renewed, MeshLab & PyMeshLab everywhere, & so does every tool calibration given in 2026 (D4).
 - **Q1 2027:** triage the 43 dependencies never audited, parsers of untrusted input first, as [WO-0003][WO-0003] lays out.
 - **Before 2028-01-01:** [WO-0004][WO-0004], [WO-0005][WO-0005] & [WO-0006][WO-0006].
@@ -122,7 +128,7 @@ From Purple_Team's [work orders][WO] & open NCRs, sized for the quota in hand.
 
 Drift the Clerk noticed in Purple_Team's records. The chair routes it, or doesn't.
 
-- [WO-0003][WO-0003] still reads READY, in its file & in the index, though v5.1.4 carried batches A to D & passed re-inspection.
+- [WO-0003][WO-0003] still reads READY, in its file & in the index, though v5.1.4 carried batches A to D & passed re-inspection, & HRConvert2 v4.4.5 has taken them.
 - [CAPA-0003][CAPA-0003] reads "VERIFIED, waiting on NCR-0003", & NCR-0003 closed on 2026-12-08.
 - R-010 in the [risk register][risk] says NCR-0005 is open. It closed on 2026-12-07.
 - [MN-0001][MN-0001]'s action 10 is still Open, though NCR-0001's advisory was published on 2026-12-09.
@@ -159,7 +165,8 @@ Drift the Clerk noticed in Purple_Team's records. The chair routes it, or doesn'
 [SOP-007]: https://github.com/zelon88/Purple_Team/blob/HEAD/SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md
 [WI-002]: https://github.com/zelon88/Purple_Team/blob/HEAD/WI/WI-002_QUALIFIED_MODELS.md
 [WI-003]: https://github.com/zelon88/Purple_Team/blob/HEAD/WI/WI-003_RELEASE_INSPECTION.md
-[PT25]: https://github.com/zelon88/Purple_Team/pull/25
 [PT38]: https://github.com/zelon88/Purple_Team/pull/38
+[PT44]: https://github.com/zelon88/Purple_Team/pull/44
+[NCR-0020]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/NCR/NCR-0020.md
 [HOLD-0003]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/HOLDS/HOLD-0003.md
 [NCR-0019]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/NCR/NCR-0019.md
