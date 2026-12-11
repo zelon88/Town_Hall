@@ -40,6 +40,7 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 
 - Every calibration lapses on the January 1st after it was given ([SOP-007][SOP-007]), the 29 canon tools calibrated on 12/10 among them. [NCR-0013][NCR-0013] item 4 suggests letting a late-year calibration run to the January 1st after next, as the December rule does for approvals.
 - Blocks: registered evidence for January's releases.
+- **Deferred by the chair on 12/10:** the tool calibration can wait.
 
 **D5. HRCloud3 v1.1.3's six decisions**, to confirm or reverse. They're listed in its status notes, & are best settled before its inspection.
 
@@ -55,7 +56,7 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 **D9. Decisions waiting in meeting notes**
 
 - [MN-0001][MN-0001]: #7, release-candidate branches & convention 15; #8, a schedule for the read-only brief, which the Clerk could run; #9, naming the account successor.
-- [MN-0002][MN-0002]: #4, ASP-0006's safe-open block; #5, the dissimilar-twin rule; #6, the peer review proposals. One of them is a continuity test: a fresh model, given only the public repositories, is told to carry development on. It would test the claim this org is built on.
+- [MN-0002][MN-0002]: #4, ASP-0006's safe-open block; #5, the dissimilar-twin rule; #6, the peer review proposals. One of them is a continuity test: a fresh model, given only the public repositories, is told to carry development on. It would test the claim this org is built on. **Deferred by the chair on 12/10 as too soon:** he hasn't yet seen what operating the quality policy himself looks like.
 
 **D10. Approving the quality system**
 
