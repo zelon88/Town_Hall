@@ -65,7 +65,7 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 
 ## The chair's own to-dos
 
-- [ ] [NCR-0006][NCR-0006], Major: replace the convention list in the claude.ai Project instructions with a pointer to canon's `Documentation/CODING_CONVENTIONS.txt`. Only the Owner can edit them.
+- [x] [NCR-0006][NCR-0006], Major: replace the convention list in the claude.ai Project instructions with a pointer to canon's `Documentation/CODING_CONVENTIONS.txt`. Done 12/10, & the Clerk checked it. The Purple Team closes the NCR once its document register lists the instructions as a controlled copy.
 - [ ] Send HRConvert2 v4.4.4 & HRCloud3 v1.1.3 to release inspection under [WI-003][WI-003]. The Clerk drafts both hand-offs on request.
 - [ ] After each push, give the product chat its commit, so its tool register can name it. [Purple_Team #25][PT25] waits on HRConvert2's, & HRCloud3's register update waits on its own.
 - [ ] Run HRConvert2's egress test on the dev machine, to close [NCR-0011][NCR-0011].
