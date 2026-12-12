@@ -29,16 +29,11 @@ Every dependency approval given in 2026 lapses on 2027-01-01 ([R-001][risk]). Ca
 
 Decisions awaiting the chair, the most pressing first. The Clerk recommends & the chair rules. D1 & D2 were ruled on 2026-12-10; D2's direct commits come back here once the format settles.
 
-**D14. Making the release gate enforce** ([NCR-0023][NCR-0023], Major, opened 12/12)
-
-- HRConvert2 #183 was merged & v4.4.6 tagged with its Owner acceptance still the template's text, its Tag section blank, & `release_gate.py` not run. The release was the one inspected, & its upgrade from v4.4.4 was tested, so the harm is to the record.
-- The Purple Team asks to install the gate's workflow in each product repository, with branch protection requiring it on release pull requests. Both are repository settings, which are the Owner's, so the Quality Manager opens those pull requests once the chair says so.
-- Best settled before HRCloud3's release this week.
-
 **D3. Tagging canon v5.1.4**
 
 - From about 12/17, after a week on `main`, or sooner if the chair shortens the week. HRConvert2's half of D3 was settled when v4.4.6 was tagged.
 - 12/12: the chair will ask the Purple Team whether he can revise his approval & tag sooner. No installation updates from canon's own tags ([REL-HRProprietary-v5.1.4][REL514], step 8), so the date changes no installation's approvals either way.
+- Since 12/12, `main` carries the release gate's workflow on top of v5.1.4, so the inspected commit, `5c3eb01`, is no longer its tip. Which commit the tag names is worth settling with the Purple Team.
 
 **D6. HRProtect's open decisions:** 13 from v0.0.9 & 11 from v0.0.8, none answered in its records since 12/05. Best settled before next week's canon sync, so the Fable session doesn't spend quota waiting on them.
 
@@ -65,6 +60,7 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 
 ### Settled
 
+- **D14, done 12/12,** for [NCR-0023][NCR-0023]: the chair merged the release gate's workflow in HRProprietary #23, HRConvert2 #184, HRCloud3 #17 & HRProtect #8, & reports his comment on HRConvert2 #183 posted. ScanCore has none. NCR-0023 closes once the Purple Team finds the gate required to merge, a branch protection setting the Clerk can't read.
 - **D13, ruled 12/12:** option 1, with full focus on HRCloud3. HRProtect next week, with full quota.
 - **D7, ruled 12/12:** yes. The Purple Team writes the line in AGENTS.md & SOP-004, marked non-binding.
 - **D9, ruled 12/12, in full,** for [MN-0001][MN-0001]: #7, no release-candidate branches, so releases stay drop-in archives under SOP-005; #8, no scheduled brief, since the Clerk's sweep covers it; #9, done, as [MN-0004][MN-0004] records. MN-0002's three, which D9 also held, are D15.
@@ -75,7 +71,7 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 
 - [x] [NCR-0006][NCR-0006], Major: replace the convention list in the claude.ai Project instructions with a pointer to canon's `Documentation/CODING_CONVENTIONS.txt`. Done 12/10, & the Clerk checked it. The Purple Team closed it on 12/12.
 - [x] Release HRConvert2 v4.4.4 to v4.4.6, tagging v4.4.4 & v4.4.6, & HRCloud3 v1.1.3 & v1.1.4. Each passed inspection under [WI-003][WI-003].
-- [ ] Comment on HRConvert2 #183 with v4.4.6's acceptance & tag decision, in the chair's own words ([NCR-0023][NCR-0023] item 1).
+- [x] Comment on HRConvert2 #183 with v4.4.6's acceptance & tag decision, in the chair's own words ([NCR-0023][NCR-0023] item 1). Posted 12/12, by the chair's report.
 - [ ] After each push, give the product chat its commit, so its tool register pull request can name it.
 - [ ] Run HRConvert2's egress test on the dev machine, to close [NCR-0011][NCR-0011].
 
@@ -103,7 +99,7 @@ From Purple_Team's [work orders][WO] & open NCRs, sized for the quota in hand.
 - [NCR-0004][NCR-0004] waits on HRProtect's sync.
 - [WO-0006][WO-0006] waits on the chair (D8).
 - [NCR-0011][NCR-0011] waits on the egress test on a real host.
-- [NCR-0023][NCR-0023] waits on the chair's comment on HRConvert2 #183 & his word on the release gate (D14).
+- [NCR-0023][NCR-0023] waits on the Purple Team's check of the chair's comment & of branch protection (D14).
 
 ## Calendar
 
@@ -115,7 +111,7 @@ From Purple_Team's [work orders][WO] & open NCRs, sized for the quota in hand.
 - **Q1 2027:** triage the never-audited dependencies, parsers of untrusted input first, as [WO-0003][WO-0003] lays out.
 - **Before 2028-01-01:** [WO-0004][WO-0004], [WO-0005][WO-0005] & [WO-0006][WO-0006].
 - **Every two weeks or so:** the planning document, & a quality pass from each product that reads one component by hand ([SOP-006][SOP-006]). No management review is recorded yet, so the next planning document makes MR-0001.
-- **Each release:** the three documents, the chair's approval line, inspection under WI-003, & the chair's own test before pushing. Before merging, the release pull request's Owner acceptance, in the chair's own words, & its Tag section ([NCR-0023][NCR-0023]).
+- **Each release:** the three documents, the chair's approval line, inspection under WI-003, & the chair's own test before pushing. Before merging, the release pull request's Owner acceptance, in the chair's own words, & its Tag section, which the release gate now checks ([NCR-0023][NCR-0023]).
 
 ## For the Purple Team
 
