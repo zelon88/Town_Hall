@@ -129,7 +129,7 @@ Drift the Clerk noticed in Purple_Team's records. The chair routes it, or doesn'
 - [NCR-0006][NCR-0006] is still OPEN, though the Project instructions have pointed at canon since 12/10. Its closure waits on the document register.
 - [CAPA-0003][CAPA-0003] reads "VERIFIED, waiting on NCR-0003", & NCR-0003 closed on 2026-12-08.
 - R-010 in the [risk register][risk] says NCR-0005 is open. It closed on 2026-12-07.
-- [MN-0001][MN-0001]'s action 10 is still Open, though NCR-0001's advisory was published on 2026-12-09.
+- [MN-0001][MN-0001]'s action 10 is still Open. Its advisory was published on 2026-12-09, once v5.1.1 & v4.4.3 carried the fix, as NCR-0001 records. v5.1.2, which the action also names, was never tagged, & canon's next tag is v5.1.4 (D3).
 
 [risk]: https://github.com/zelon88/Purple_Team/blob/HEAD/REGISTERS/RISK_REGISTER.md
 [WO]: https://github.com/zelon88/Purple_Team/tree/HEAD/WORK_ORDERS
