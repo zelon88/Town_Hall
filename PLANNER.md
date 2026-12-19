@@ -76,9 +76,9 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 - [x] Comment on HRConvert2 #183 with v4.4.6's acceptance & tag decision, in the chair's own words ([NCR-0027][NCR-0027] item 1). Posted 12/12, by the chair's report.
 - [x] Push HRConvert2 v4.4.7 with its repository `config.php`, sent as `REPOSITORY-ONLY-Resources-config.php`, committed as `Resources/config.php`. The archive leaves it out, & this is the first release since v4.4.4 whose repository `config.php` changes. Pushed 12/12.
 - [ ] After each push, give the product chat its commit, so its tool register pull request can name it.
-- [ ] Re-run the v4.4.7 tag build's failed jobs, & revoke the old Docker Hub token if it isn't already (NCR-0030). The new token works, but Docker Hub still had no v4.4.7 at 11:45 PM on 12/18.
-- [ ] Replace HRConvert2's Docker Hub description with the new README copy the HRConvert2 chat sent. The old one still holds the claims [NCR-0029][NCR-0029] takes out.
-- [ ] Blender: see its dependency audit through to your approval, & decide its sandbox profile's memory limit & the shipped Minimum Per Conversion Resources. v4.4.8 waits on the audit. Its animation scope was settled on 12/18.
+- [x] Re-run the v4.4.7 tag build's failed jobs (NCR-0030). Re-run around midnight on 12/19. Docker Hub didn't show v4.4.7 yet at 12:15 AM. Revoke the old Docker Hub token, if it isn't already.
+- [x] Replace HRConvert2's Docker Hub description with the new README copy. Done by 12/19, & the claims [NCR-0029][NCR-0029] takes out are gone from it.
+- [ ] Blender: see its dependency audit through to your approval, & decide its sandbox profile's memory limit & the shipped Minimum Per Conversion Resources. The audit is under way. v4.4.8 waits on it.
 - [ ] HRCloud3 v1.1.5: your own test, then whether it's HRCloud3's first tag, & your acceptance & tag decision in its release pull request's description. It passed inspection on 12/18.
 - [ ] Run HRConvert2's egress test on the dev machine, to close [NCR-0011][NCR-0011].
 - [ ] On a real host, confirm that `-u` from v5.1.4 adds `--Sign In Upload Pass Window--` by itself, as canon v5.1.5's status note asks.
