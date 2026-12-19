@@ -79,7 +79,7 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 - [x] Re-run the v4.4.7 tag build's failed jobs (NCR-0030). Re-run around midnight on 12/19. Docker Hub didn't show v4.4.7 yet at 12:15 AM. Revoke the old Docker Hub token, if it isn't already.
 - [x] Replace HRConvert2's Docker Hub description with the new README copy. Done by 12/19, & the claims [NCR-0029][NCR-0029] takes out are gone from it.
 - [ ] Blender: see its dependency audit through to your approval, & decide its sandbox profile's memory limit & the shipped Minimum Per Conversion Resources. The audit is under way. v4.4.8 waits on it.
-- [x] HRCloud3 v1.1.5: your own test, the release pull request & the push. Pushed on 12/18 as HRCloud3 #18, the tree inspected, with no tag, as its approval section says.
+- [x] HRCloud3 v1.1.5: your own test, the release pull request & the push. Pushed on 12/18 as HRCloud3 #18, the tree [REL-HRCloud3-v1.1.5][REL115] inspected, with no tag, as its approval section says.
 - [ ] Run HRConvert2's egress test on the dev machine, to close [NCR-0011][NCR-0011].
 - [ ] On a real host, confirm that `-u` from v5.1.4 adds `--Sign In Upload Pass Window--` by itself, as canon v5.1.5's status note asks.
 
