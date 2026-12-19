@@ -10,7 +10,7 @@ Last swept 2026-12-18, from Purple_Team at `cfa583a`, each product's default bra
 | :--- | :--- | :--- | :--- | :--- |
 | HRProprietary | v5.1.5, pushed 12/18 | v5.1.5 | Is canon | Pipeline fallback behaviour, then GUI applications, by the chair's word of 12/18. HRProtect's real-time monitor TUI comes to canon once it's reconciled. The products' `ur` changes wait to be reconciled, among them HRConvert2's UNAPPROVED folder & HRCloud3's apps. |
 | HRConvert2 | v4.4.7 | v4.4.7 | v5.1.4 | v4.4.8, finishing development, then testing, Blender's dependency audit & its final form: the fixes for [NCR-0029][NCR-0029], Major, & NCR-0024, v4.4.7's findings, meshlab2 built into UNAPPROVED & not offered, & Blender as a second Model implementation, with previews. Its Docker image leaves Blender out. Canon v5.1.5's Authentication Core at its next sync. |
-| HRCloud3 | v1.1.4 | None | v5.1.4 | v1.1.5, its sync to canon v5.1.5 ([NCR-0025][NCR-0025]), passed inspection ([REL-HRCloud3-v1.1.5][REL115]). The chair's own test, then the push. No pipelines yet. |
+| HRCloud3 | v1.1.5, pushed 12/18 | None | v5.1.5 | Compression & encryption nearly done, & the admin, settings & app pages work. No pipelines yet. |
 | HRProtect | v0.0.9 | None | v5.1.0 | Canon sync to v5.1.5 on Fable, under way since the night of 12/18. Then a real-time monitor TUI, by the chair's plan. |
 | ScanCore | Not read | v2.0.0 | n/a | No status notes in the Project. Since 12/08, only the release gate's workflow has landed. |
 
@@ -79,7 +79,7 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 - [x] Re-run the v4.4.7 tag build's failed jobs (NCR-0030). Re-run around midnight on 12/19. Docker Hub didn't show v4.4.7 yet at 12:15 AM. Revoke the old Docker Hub token, if it isn't already.
 - [x] Replace HRConvert2's Docker Hub description with the new README copy. Done by 12/19, & the claims [NCR-0029][NCR-0029] takes out are gone from it.
 - [ ] Blender: see its dependency audit through to your approval, & decide its sandbox profile's memory limit & the shipped Minimum Per Conversion Resources. The audit is under way. v4.4.8 waits on it.
-- [ ] HRCloud3 v1.1.5: your own test, then whether it's HRCloud3's first tag, & your acceptance & tag decision in its release pull request's description. It passed inspection on 12/18.
+- [x] HRCloud3 v1.1.5: your own test, the release pull request & the push. Pushed on 12/18 as HRCloud3 #18, the tree inspected, with no tag, as its approval section says.
 - [ ] Run HRConvert2's egress test on the dev machine, to close [NCR-0011][NCR-0011].
 - [ ] On a real host, confirm that `-u` from v5.1.4 adds `--Sign In Upload Pass Window--` by itself, as canon v5.1.5's status note asks.
 
@@ -87,12 +87,12 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 
 By [SOP-004][SOP-004]. The chair rules.
 
-- **The limit on work in progress.** HRCloud3 v1.1.5 has passed inspection & waits for its push, HRConvert2 v4.4.8 is finishing development, & HRProtect's sync is being built. None of the three starts another build until its current one is released.
+- **The limit on work in progress.** HRConvert2 v4.4.8 is finishing development & HRProtect's sync is being built, so neither starts another build until its current one is released. Canon & HRCloud3 may start theirs.
 - **1. Urgent.** No Critical NCR is open. [NCR-0025][NCR-0025], a WI-001 stub, waits on HRCloud3's & HRProtect's next canon syncs, & the chair weighs it privately. Two open bugs reached users. [NCR-0004][NCR-0004], Major, is fixed in canon v5.1.2, & HRConvert2 & HRCloud3 have taken the fix. It closes when HRProtect syncs. [NCR-0018][NCR-0018], Minor, is in HRConvert2's documents.
-- **2. Canon lag.** HRProtect carries canon v5.1.0, five versions behind. HRConvert2 & HRCloud3 carry v5.1.4, one behind.
+- **2. Canon lag.** HRProtect carries canon v5.1.0, five versions behind. HRConvert2 carries v5.1.4, one behind. HRCloud3 is on v5.1.5.
 - **3. Neglect.** HRProtect again: its last status notes are from 12/05.
 
-So: HRCloud3's canon sync, for NCR-0025, then HRProtect's, on Fable, inspection included ([WI-002][WI-002]). The chair took up both on 12/18.
+So: HRProtect's canon sync, on Fable, inspection included ([WI-002][WI-002]), under way since 12/18. HRCloud3's, for NCR-0025, was pushed as v1.1.5 on 12/18.
 
 ## Work by quota
 
@@ -114,7 +114,7 @@ From Purple_Team's [work orders][WO] & open NCRs, sized for the quota in hand.
 ## Calendar
 
 - **The holidays:** the chair expects little time over the next two weeks.
-- **12/18:** HRCloud3 v1.1.5 passed inspection, & the chair tests it that night. HRConvert2 v4.4.8 finishing development. HRProtect's sync under way, with a real-time monitor TUI to follow.
+- **12/18:** HRCloud3 v1.1.5 pushed, untagged. HRConvert2 v4.4.8 finishing development, its dependency audit under way. HRProtect's sync under way, with a real-time monitor TUI to follow.
 - **By 12/31:** HRProtect's sync pushed, so its users have the renewals.
 - **2027-01-01:** 2026's dependency approvals lapse wherever they haven't been renewed, & so does every tool calibration given in 2026 (D4).
 - **Q1 2027:** triage the never-audited dependencies, parsers of untrusted input first, as [WO-0003][WO-0003] lays out.
