@@ -45,6 +45,7 @@ That is how a small team with almost no capital ships enterprise grade software 
 - Product teams report to the Orchestrator, one per branded product: HRProprietary (the Engine, canon), HRConvert2, HRCloud3, HRProtect & ScanCore.
 - QC Inspectors report to the Purple Team Manager. The quality system lives in [Purple_Team](https://github.com/zelon88/Purple_Team): its manual, SOPs, work orders, nonconformances, holds & registers.
 - Marketing lives in [Town_Crier](https://github.com/zelon88/Town_Crier). It works only with what the quality process has shipped & doesn't negotiate with it. Negotiation is the Orchestrator's job.
+- Town_Hall is the Orchestrator's office: notes, planning & the non-binding record. The product teams hand builds & notes to one another in a repository of their own, not here.
 - Any role may be held by a human, an AI or both.
 
 ## What's in here
