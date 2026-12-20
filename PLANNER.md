@@ -9,7 +9,7 @@ Last swept 2026-12-19, from Purple_Team at `38a3206`, each product's default bra
 | Product | Default branch | Newest tag | Canon it carries | Next |
 | :--- | :--- | :--- | :--- | :--- |
 | HRProprietary | v5.1.5, pushed 12/18 | v5.1.5 | Is canon | Pipeline fallback behaviour & the real-time monitor TUI, then GUI applications. The TUI moved here from HRProtect by the chair's word of 12/19, & HRProtect takes it at its next sync, on Fable. The products' `ur` changes wait to be reconciled, among them HRConvert2's UNAPPROVED folder & HRCloud3's apps. |
-| HRConvert2 | v4.4.7 | v4.4.7 | v5.1.4 | v4.4.8: the fixes for [NCR-0029][NCR-0029], Major, & NCR-0024, v4.4.7's findings, meshlab2 built into UNAPPROVED & not offered, & Blender as a second Model implementation, with previews. Its Docker image leaves Blender out. Its inspection, [REL-HRConvert2-v4.4.8][REL448], placed [HOLD-0005][HOLD-0005] on 12/19 & opened [NCR-0032][NCR-0032], Minor, on the procedures. The chair released item 1, the 3D Scenes install's NumPy, by concession, for v4.4.9 to correct. Item 2, the README, is corrected & in re-inspection. Canon v5.1.5's Authentication Core at its next sync. |
+| HRConvert2 | v4.4.7 | v4.4.7 | v5.1.4 | v4.4.8: the fixes for [NCR-0029][NCR-0029], Major, & NCR-0024, v4.4.7's findings, meshlab2 built into UNAPPROVED & not offered, & Blender as a second Model implementation, with previews. Its Docker image leaves Blender out. Its inspection, [REL-HRConvert2-v4.4.8][REL448], placed [HOLD-0005][HOLD-0005] on 12/19 & opened [NCR-0032][NCR-0032], Minor, on the procedures. The chair released item 1, the 3D Scenes install's NumPy, by concession, for v4.4.9 to correct. Item 2, the README, was corrected, & its re-inspection placed HOLD-0006 on another README line. Candidate 6 corrected that & passed re-inspection at 10:17 PM, in [Purple_Team #80][PT80], waiting for your merge. Canon v5.1.5's Authentication Core at its next sync. |
 | HRCloud3 | v1.1.5, pushed 12/18 | None | v5.1.5 | Compression & encryption nearly done, & the admin, settings & app pages work. No pipelines yet. |
 | HRProtect | v0.0.9 | None | v5.1.0 | v1.0.0, its canon sync to v5.1.5, built on Fable & in inspection since 12/19. Then more security features, on Fable, by the chair's word of 12/19. The real-time monitor TUI went to canon. |
 | ScanCore | Not read | v2.0.0 | n/a | No status notes in the Project. Since 12/08, only the release gate's workflow has landed. |
@@ -89,7 +89,7 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 
 By [SOP-004][SOP-004]. The chair rules.
 
-- **The limit on work in progress.** HRConvert2 v4.4.8 & HRProtect v1.0.0 are each in inspection, so neither starts another build until its current one is released. Canon & HRCloud3 may start theirs.
+- **The limit on work in progress.** HRConvert2 v4.4.8 has passed & waits on its release, & HRProtect v1.0.0 is in inspection, so neither starts another build until its current one is released. Canon & HRCloud3 may start theirs.
 - **1. Urgent.** No Critical NCR is open. [NCR-0025][NCR-0025], a WI-001 stub, waits on HRCloud3's & HRProtect's next canon syncs, & the chair weighs it privately. Two open bugs reached users. [NCR-0004][NCR-0004], Major, is fixed in canon v5.1.2, & HRConvert2 & HRCloud3 have taken the fix. It closes when HRProtect syncs. [NCR-0018][NCR-0018], Minor, is in HRConvert2's documents.
 - **2. Canon lag.** HRProtect carries canon v5.1.0, five versions behind. HRConvert2 carries v5.1.4, one behind. HRCloud3 is on v5.1.5.
 - **3. Neglect.** HRProtect's notes are current, as of 12/19. ScanCore has no status notes, & nothing but the release gate's workflow has landed in it since 12/08.
@@ -111,13 +111,13 @@ From Purple_Team's [work orders][WO] & open NCRs, sized for the quota in hand.
 - [NCR-0011][NCR-0011] waits on the egress test on a real host.
 - [NCR-0027][NCR-0027] waits on the Purple Team's check of the chair's comment & of branch protection (D14).
 - [NCR-0025][NCR-0025] waits on HRCloud3's & HRProtect's canon syncs, then on the chair's decision to release it.
-- NCR-0030, Major, in [Purple_Team #73][PT73]: the new token & the re-run worked, & Docker Hub's `latest` has been v4.4.7 since 12:35 AM on 12/19. Closing it is the Purple Team's. The same pull request adds a daily check that each product's newest release is Docker Hub's `latest`.
+- NCR-0030, Major, in [Purple_Team #73][PT73]: the new token & the re-run worked, & Docker Hub's `latest` has been v4.4.7 since 12:35 AM on 12/19. The QM's closure is in [Purple_Team #81][PT81], waiting for your merge. The same pull request adds a daily check that each product's newest release is Docker Hub's `latest`.
 
 ## Calendar
 
 - **The holidays:** the chair expects little time over the next two weeks.
 - **12/18:** HRCloud3 v1.1.5 pushed, untagged. HRConvert2 v4.4.8 finishing development, its dependency audit under way. HRProtect's sync under way, with a real-time monitor TUI to follow.
-- **12/19:** HRConvert2 v4.4.8 held by [HOLD-0005][HOLD-0005], & its correction in re-inspection. HRProtect v1.0.0 in inspection. The real-time monitor TUI moves to canon, & HRProtect's next work is security features.
+- **12/19:** HRConvert2 v4.4.8 held by [HOLD-0005][HOLD-0005], then on re-inspection by HOLD-0006, & passed at 10:17 PM ([Purple_Team #80][PT80]). HRProtect v1.0.0 in inspection. The real-time monitor TUI moves to canon, & HRProtect's next work is security features.
 - **By 12/31:** HRProtect's sync pushed, so its users have the renewals.
 - **2027-01-01:** 2026's dependency approvals lapse wherever they haven't been renewed, & so does every tool calibration given in 2026 (D4).
 - **Q1 2027:** triage the never-audited dependencies, parsers of untrusted input first, as [WO-0003][WO-0003] lays out.
@@ -175,6 +175,8 @@ Drift the Clerk noticed in Purple_Team's records. The chair routes it, or doesn'
 [WO-0009]: https://github.com/zelon88/Purple_Team/blob/HEAD/WORK_ORDERS/WO-0009_HEADER_HARDWARE_LINE.md
 [PT60]: https://github.com/zelon88/Purple_Team/pull/60
 [PT73]: https://github.com/zelon88/Purple_Team/pull/73
+[PT80]: https://github.com/zelon88/Purple_Team/pull/80
+[PT81]: https://github.com/zelon88/Purple_Team/pull/81
 [SOP-004]: https://github.com/zelon88/Purple_Team/blob/HEAD/SOP/SOP-004_ORCHESTRATION.md
 [SOP-006]: https://github.com/zelon88/Purple_Team/blob/HEAD/SOP/SOP-006_PLANNING_AND_QUALITY_CYCLE.md
 [SOP-007]: https://github.com/zelon88/Purple_Team/blob/HEAD/SOP/SOP-007_TEST_AND_TOOL_REGISTRATION.md
