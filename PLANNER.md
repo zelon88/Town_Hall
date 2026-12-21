@@ -11,7 +11,7 @@ Last swept 2026-12-20, from Purple_Team at `fbc76c8`, each product's default bra
 | HRProprietary | v5.1.5, pushed 12/18 | v5.1.5 | Is canon | Pipeline fallback behaviour & the real-time monitor TUI, then GUI applications. The TUI moved here from HRProtect by the chair's word of 12/19, & HRProtect takes it at its next sync, on Fable. The products' `ur` changes wait to be reconciled, among them HRConvert2's UNAPPROVED folder & HRCloud3's apps. |
 | HRConvert2 | v4.4.8, pushed 12/19 as [HRConvert2 #188][HRC188] | v4.4.7 | v5.1.4 | Tag v4.4.8. It carries [NCR-0033][NCR-0033]'s fix, & SOP-005 tags a security fix at once. v4.4.8 passed under [REL-HRConvert2-v4.4.8][REL448], after [HOLD-0005][HOLD-0005] & HOLD-0006. Then v4.4.9, which corrects the 3D Scenes install's NumPy, by HOLD-0005's concession. Canon v5.1.5's Authentication Core at its next sync. |
 | HRCloud3 | v1.1.5, pushed 12/18 | None | v5.1.5 | Compression & encryption nearly done, & the admin, settings & app pages work. No pipelines yet. |
-| HRProtect | v0.0.9 | None | v5.1.0 | v1.0.0, its canon sync to v5.1.5, built on Fable. Its final is ready, & the Purple Team QM writes its Inspector's prompt, by the chair's word of 12/20. Then more security features, on Fable, by the chair's word of 12/19. The real-time monitor TUI went to canon. |
+| HRProtect | v0.0.9 | None | v5.1.0 | v1.0.0, its canon sync to v5.1.5, built on Fable. Its final is in final inspection, from the Purple Team QM's prompt, since the night of 12/20. Then more security features, on Fable, by the chair's word of 12/19. The real-time monitor TUI went to canon. |
 | ScanCore | Not read | v2.0.0 | n/a | No status notes in the Project. Since 12/08, only the release gate's workflow has landed. |
 
 ## The 2027-01-01 deadline
@@ -20,9 +20,9 @@ Every dependency approval given in 2026 lapses on 2027-01-01 ([R-001][risk]). Ca
 
 - **Done for HRConvert2 & HRCloud3.** HRConvert2 v4.4.6 & v4.4.7 are tagged & carry them, so its users on `'latest'` have them. v4.4.5, the sync itself, was never tagged, & stays untagged: a GitHub release for it now would become `'latest'` & move installations back ([NCR-0027][NCR-0027] item 2). HRCloud3 v1.1.4 is pushed & carries them, & HRCloud3 has no tags.
 - **HRProprietary.** v5.1.4 & v5.1.5 carry them, & both are tagged. No installation updates from canon's own tags ([REL-HRProprietary-v5.1.4][REL514], step 8).
-- **HRProtect** is the last product still on 2026's approvals. It has no tags, & `--Require Current Dependency Approvals--` ships FALSE, so on 01/01 its pipelines warn rather than stop. Its sync from canon v5.1.0 is still to come, on Fable, & its users have the renewals only once it's pushed.
+- **HRProtect** is the last product still on 2026's approvals. It has no tags, & `--Require Current Dependency Approvals--` ships FALSE, so on 01/01 its pipelines warn rather than stop. v1.0.0, its sync, is in final inspection & carries the renewals. Its users have them once it's pushed, & WO-0003 is done then.
 - **Clearances** [CLR-0001][CLR1] & [CLR-0002][CLR2] now lapse on 2028-01-01, by [MN-0006][MN-0006], & need no renewal this season.
-- **MeshLab & PyMeshLab** weren't renewed. HRConvert2 v4.4.6 retired both & runs its Model pipeline on Assimp & trimesh. [WO-0007][WO-0007] is still in progress.
+- **MeshLab & PyMeshLab** weren't renewed, & their approvals end on 01/01/2027. HRConvert2 v4.4.6 retired both & runs its Model pipeline on Assimp & trimesh. Canon & HRCloud3 still name both in their Model pipeline's record, so from 01/01 that pipeline warns on every request, & is refused where an administrator requires current approvals, until canon takes HRConvert2's Model work ([WO-0007][WO-0007]). WO-0007 asks for a one-sentence notice to administrators until then. The Clerk found none in canon on 12/20.
 - **Tool calibrations** now expire on 2028-01-01. By [MN-0006][MN-0006] & [SOP-007][SOP-007], anything given on or after 1 November runs to 1 January of the year after next (D4).
 - [WO-0008][WO-0008] gives approvals one expiry rule & one clock, so every reader lapses an approval at the same moment ([NCR-0017][NCR-0017]).
 
@@ -91,7 +91,7 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 By [SOP-004][SOP-004]. The chair rules.
 
 - **The limit on work in progress.** HRProtect v1.0.0 waits on its inspection, so HRProtect starts no other build until v1.0.0 is released. HRConvert2, canon & HRCloud3 may start theirs.
-- **1. Urgent.** No Critical NCR is open. [NCR-0025][NCR-0025], a WI-001 stub, waits on HRCloud3's & HRProtect's next canon syncs, & the chair weighs it privately. Two open bugs reached users. [NCR-0004][NCR-0004], Major, is fixed in canon v5.1.2, & HRConvert2 & HRCloud3 have taken the fix. It closes when HRProtect syncs. [NCR-0018][NCR-0018], Minor, is in HRConvert2's documents.
+- **1. Urgent.** No Critical NCR is open. [NCR-0025][NCR-0025], a WI-001 stub, waits on HRCloud3's & HRProtect's next canon syncs, & the chair weighs it privately. Three open bugs reached users. [NCR-0033][NCR-0033], Major & published, is open in canon & HRCloud3, & closes when canon takes HRConvert2's gate programs. [NCR-0004][NCR-0004], Major, is fixed in canon v5.1.2, & HRConvert2 & HRCloud3 have taken the fix. It closes when HRProtect syncs. [NCR-0018][NCR-0018], Minor, is in HRConvert2's documents.
 - **2. Canon lag.** HRProtect carries canon v5.1.0, five versions behind. HRConvert2 carries v5.1.4, one behind. HRCloud3 is on v5.1.5.
 - **3. Neglect.** HRProtect's notes are current, as of 12/19. ScanCore has no status notes, & nothing but the release gate's workflow has landed in it since 12/08.
 
@@ -118,7 +118,7 @@ From Purple_Team's [work orders][WO] & open NCRs, sized for the quota in hand.
 - **The holidays:** the chair expects little time over the next two weeks.
 - **12/18:** HRCloud3 v1.1.5 pushed, untagged. HRConvert2 v4.4.8 finishing development, its dependency audit under way. HRProtect's sync under way, with a real-time monitor TUI to follow.
 - **12/19:** HRConvert2 v4.4.8 held by [HOLD-0005][HOLD-0005], then on re-inspection by HOLD-0006, & passed at 10:17 PM ([Purple_Team #80][PT80]), & was pushed at 11:38 PM. NCR-0030 closed ([Purple_Team #81][PT81]). The real-time monitor TUI moves to canon, & HRProtect's next work is security features.
-- **12/20:** HRProtect v1.0.0's final is ready, & the Purple Team QM writes its Inspector's prompt. HRConvert2 v4.4.8 waits on its tag.
+- **12/20:** HRProtect v1.0.0 in final inspection, from the Purple Team QM's prompt. HRConvert2 v4.4.8 waits on its tag.
 - **By 12/31:** HRProtect's sync pushed, so its users have the renewals.
 - **2027-01-01:** 2026's dependency approvals lapse wherever they haven't been renewed, & so does every tool calibration given in 2026 (D4).
 - **Q1 2027:** triage the never-audited dependencies, parsers of untrusted input first, as [WO-0003][WO-0003] lays out.
