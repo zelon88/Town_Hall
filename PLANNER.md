@@ -30,6 +30,11 @@ Every dependency approval given in 2026 lapses on 2027-01-01 ([R-001][risk]). Ca
 
 Decisions awaiting the chair, the most pressing first. The Clerk recommends & the chair rules. D1 & D2 were ruled on 2026-12-10; D2's direct commits come back here once the format settles.
 
+**D18. Scheduling & automation, an idea to talk over with the Quality Manager & the teams after the push** (the chair's word of 12/22, 2:51 AM)
+
+- **The chair's idea:** a daily task picks the short straw & writes it down. Tasks spread through the week give each product's final its inspection in a fresh session, & do nothing when no final waits. Each product chat gets a task to check Town_Archive for work.
+- **The Clerk's notes, non-binding:** the short straw is direction, which only the chair, the Quality Manager & Town_Hall plan, so it's best written to Town_Hall as a recommendation. The Clerk could run it from its own chat each morning, on the model WI-002 names. An inspection could start only when a final has the Quality Manager's prompt & no release record, run by the Quality Manager's Agent SDK launcher on a timer on the chair's machine. That launcher sets WI-002's model & effort, & a script can check for work before any model starts. A scheduled task in Claude can set neither, & spends quota to find nothing. Product chats are the weak part. A scheduled task starts a fresh session without a build's context, & most of their waiting is on the chair.
+
 **D17. When a release is stamped** ([NCR-0031][NCR-0031], Minor, opened 12/18)
 
 - The Inspector of REL-HRCloud3-v1.1.5 found the stamps & the three documents made before the freeze, as in canon v5.1.5. SOP-005 says to stamp after it.
@@ -78,6 +83,7 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 - [x] Tag HRConvert2 v4.4.8. Tagged by 12/21.
 - [x] Canon v5.1.6's design freeze. Frozen with [WO-0010][WO-0010] & [WO-0011][WO-0011] both in it, & v5.1.6 was pushed & tagged on 12/21, closing NCR-0033 & [NCR-0035][NCR-0035].
 - [x] The TUI's work order. [WO-0017][WO-0017], the looking glass, opened 12/21 at the chair's request, so it's not among the promises [MN-0009][MN-0009] found lost.
+- [ ] After the push, talk over D18, scheduling & automation, with the Quality Manager & the teams.
 - [ ] Decide the shipped Minimum Per Conversion Resources, 128 MiB as it stands. v4.4.8's notes leave it with you.
 - [x] HRCloud3 v1.1.5: your own test, the release pull request & the push. Pushed on 12/18 as HRCloud3 #18, the tree [REL-HRCloud3-v1.1.5][REL115] inspected, with no tag, as its approval section says.
 - [ ] Run HRConvert2's egress test on the dev machine, to close [NCR-0011][NCR-0011].
