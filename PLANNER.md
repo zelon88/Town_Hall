@@ -30,6 +30,12 @@ Every dependency approval given in 2026 lapses on 2027-01-01 ([R-001][risk]). Ca
 
 Decisions awaiting the chair, the most pressing first. The Clerk recommends & the chair rules. D1 & D2 were ruled on 2026-12-10; D2's direct commits come back here once the format settles.
 
+**D19. A calibration release after a model upgrade, an idea for the Quality Manager to write into WI-002** (the chair's word of 12/22, 5:43 PM)
+
+- **The chair's idea:** the next time a model is adopted, each product switches at the start of a build cycle, & that whole release is spent calibrating the product to the new Inspector. First, the product chat is told it was upgraded, reads the SOPs, the product & its recent pull requests again, & sets out its workspace afresh. Then it runs the hand tests alone on the unchanged product, whose last test results still apply, plans what would meet the new model's inspection standards, shows the plan & freezes. Then it builds to that plan, with the chair's adjustments, & the final inspection judges a build whose only aim is to satisfy the new Inspector.
+- **What it builds on:** [MN-0011][MN-0011] moved the builder & the Inspector to a new model together, at a clean break. [WI-002][WI-002]'s first figures: built on Opus 5.5 & inspected on Opus 5.5, 9 of 13 releases passed their first inspection; inspected on Opus 5.6, none of 3.
+- **The Clerk's notes, non-binding:** have the Quality Manager sort the hand tests' findings before the plan, each into a written rule broken, which is an escape, or the new model's own standard, which becomes a proposed rule or is dropped. Then the standard lives in the documents, not in one model, & the next upgrade starts from them. Name the last release's tag, commit & tree in the prompt, so the hand tests run on exactly what passed. Send Engine findings to canon's calibration rather than fixing them in each product. Pilot it on one product first.
+
 **D18. Scheduling & automation, an idea to talk over with the Quality Manager & the teams after the push** (the chair's word of 12/22, 2:51 AM)
 
 - **The chair's idea:** a daily task picks the short straw & writes it down. Tasks spread through the week give each product's final its inspection in a fresh session, & do nothing when no final waits. Each product chat gets a task to check Town_Archive for work.
@@ -190,6 +196,7 @@ Drift the Clerk noticed in Purple_Team's records. The chair routes it, or doesn'
 [WO-0016]: https://github.com/zelon88/Purple_Team/blob/HEAD/WORK_ORDERS/WO-0016_CANON_TAKES_THE_FALLBACK.md
 [WO-0017]: https://github.com/zelon88/Purple_Team/blob/HEAD/WORK_ORDERS/WO-0017_LOOKING_GLASS.md
 [MN-0009]: https://github.com/zelon88/Purple_Team/blob/HEAD/MEETINGS/MN-0009.md
+[MN-0011]: https://github.com/zelon88/Purple_Team/blob/HEAD/MEETINGS/MN-0011.md
 [RELHRP100]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/RELEASES/REL-HRProtect-v1.0.0.md
 [HRC188]: https://github.com/zelon88/HRConvert2/pull/188
 [SOP-004]: https://github.com/zelon88/Purple_Team/blob/HEAD/SOP/SOP-004_ORCHESTRATION.md
