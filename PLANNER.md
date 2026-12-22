@@ -2,16 +2,16 @@
 
 Non-binding. Kept by the Clerk, & the chair may strike anything.
 
-Last swept 2026-12-21, from Purple_Team at `02f1cc8`, each product's default branch & tags, & the latest status notes. Purple_Team's records are linked here, not restated.
+Last swept 2026-12-21, evening, from Purple_Team at `24d2eb3`, each product's default branch & tags, & the latest status notes. Purple_Team's records are linked here, not restated.
 
 ## Where things stand
 
 | Product | Default branch | Newest tag | Canon it carries | Next |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | v5.1.5, pushed 12/18 | v5.1.5 | Is canon | v5.1.6, under way: [WO-0010][WO-0010], HRConvert2's gate programs for the Model pipeline, for [NCR-0033][NCR-0033]. Candidate 1 is halted for your design freeze. [WO-0011][WO-0011], Small, answers [NCR-0035][NCR-0035], Critical, & isn't in v5.1.6 yet. Then pipeline fallback behaviour & the real-time monitor TUI, then GUI applications. The TUI moved here from HRProtect by the chair's word of 12/19, & HRProtect takes it at its next sync, on Fable. The products' `ur` changes wait to be reconciled, among them HRConvert2's UNAPPROVED folder & HRCloud3's apps. |
-| HRConvert2 | v4.4.8, pushed 12/19 as [HRConvert2 #188][HRC188] | v4.4.8 | v5.1.4 | v4.4.8 passed under [REL-HRConvert2-v4.4.8][REL448], after [HOLD-0005][HOLD-0005] & HOLD-0006. Then v4.4.9, which corrects the 3D Scenes install's NumPy, by HOLD-0005's concession. Canon v5.1.5's Authentication Core at its next sync. |
+| HRProprietary | v5.1.6, pushed 12/21 | v5.1.6 | Is canon | v5.1.7, under way in stages by the chair's word of 6:17 PM on 12/21, with testing at the end: [WO-0001][WO-0001] first, & [WO-0012][WO-0012], the reconciliation of HRConvert2 with its Model pipeline without MeshLab, by [MN-0009][MN-0009]. Then v5.1.8, which the chair is packing: [WO-0016][WO-0016], the fallback HRConvert2 builds, & [WO-0008][WO-0008]. [WO-0014][WO-0014], HRDyno, starts in a chat of its own once WO-0012 ships, its code in canon's repository. The real-time monitor TUI moved here from HRProtect by the chair's word of 12/19, & is in no work order yet. Then GUI applications. |
+| HRConvert2 | v4.4.8, pushed 12/19 as [HRConvert2 #188][HRC188] | v4.4.8 | v5.1.4 | v4.4.9, under way, which the chair is packing: [WO-0015][WO-0015], the pipeline fallback, beside canon's v5.1.7 by MN-0009, with the chair's three decisions of 12/21 on its design; the 3D Scenes install's NumPy, by [HOLD-0005][HOLD-0005]'s concession; & v4.4.8's leftovers. Canon's Authentication Core at its next sync. |
 | HRCloud3 | v1.1.5, pushed 12/18 | None | v5.1.5 | Compression & encryption nearly done, & the admin, settings & app pages work. No pipelines yet. |
-| HRProtect | v1.0.0, pushed 12/21 as HRProtect #9 | v1.0.0 | v5.1.5 | v1.0.0 passed under [REL-HRProtect-v1.0.0][RELHRP100]. Next, more security features, on Fable, by the chair's word of 12/19. The real-time monitor TUI went to canon. |
+| HRProtect | v1.0.0, pushed 12/21 as HRProtect #9 | v1.0.0 | v5.1.5 | v1.0.0 passed under [REL-HRProtect-v1.0.0][RELHRP100]. Next, [WO-0013][WO-0013]: no scanner's sandbox runs as root, a design for the chair to freeze first. Then more security features, on Fable, by the chair's word of 12/19. The real-time monitor TUI went to canon. |
 | ScanCore | Not read | v2.0.0 | n/a | No status notes in the Project. Since 12/08, only the release gate's workflow has landed. |
 
 ## The 2027-01-01 deadline
@@ -20,9 +20,9 @@ Every dependency approval given in 2026 lapses on 2027-01-01 ([R-001][risk]). Ca
 
 - **Done for HRConvert2 & HRCloud3.** HRConvert2 v4.4.6 & v4.4.7 are tagged & carry them, so its users on `'latest'` have them. v4.4.5, the sync itself, was never tagged, & stays untagged: a GitHub release for it now would become `'latest'` & move installations back ([NCR-0027][NCR-0027] item 2). HRCloud3 v1.1.4 is pushed & carries them, & HRCloud3 has no tags.
 - **HRProprietary.** v5.1.4 & v5.1.5 carry them, & both are tagged. No installation updates from canon's own tags ([REL-HRProprietary-v5.1.4][REL514], step 8).
-- **HRProtect** v1.0.0 was pushed & tagged on 12/21 & carries the renewals, so every product has them & [WO-0003][WO-0003] is DONE. R-001 stays open until [WO-0008][WO-0008].
+- **HRProtect** v1.0.0 was pushed & tagged on 12/21 & carries the renewals, so every product has them & [WO-0003][WO-0003] is DONE. R-001 stays open until [WO-0008][WO-0008], in canon v5.1.8 by MN-0009.
 - **Clearances** [CLR-0001][CLR1] & [CLR-0002][CLR2] now lapse on 2028-01-01, by [MN-0006][MN-0006], & need no renewal this season.
-- **MeshLab & PyMeshLab** weren't renewed, & their approvals end on 01/01/2027. HRConvert2 v4.4.6 retired both & runs its Model pipeline on Assimp & trimesh. Canon still names both in its Model pipeline's record, so from 01/01 that pipeline warns on every request, & is refused where an administrator requires current approvals, until canon takes HRConvert2's Model work ([WO-0007][WO-0007]). WO-0007 asks for a one-sentence notice to administrators until then. The Clerk found none in canon on 12/20. HRCloud3 carries the same record but accepts no pipeline, as the QM found for NCR-0033 on 12/21.
+- **MeshLab & PyMeshLab** weren't renewed, & their approvals end on 01/01/2027. HRConvert2 v4.4.6 retired both & runs its Model pipeline on Assimp & trimesh. Canon still names both in its Model pipeline's record, until v5.1.7 takes HRConvert2's Model pipeline & parks its own in UNAPPROVED ([WO-0012][WO-0012], canon's half of [WO-0007][WO-0007]). That's wanted before 01/01, & no product runs canon's Model pipeline, so nothing breaks for a user if it's late. HRCloud3 carries the same record but accepts no pipeline.
 - **Tool calibrations** now expire on 2028-01-01. By [MN-0006][MN-0006] & [SOP-007][SOP-007], anything given on or after 1 November runs to 1 January of the year after next (D4).
 - [WO-0008][WO-0008] gives approvals one expiry rule & one clock, so every reader lapses an approval at the same moment ([NCR-0017][NCR-0017]).
 
@@ -35,7 +35,7 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 - The Inspector of REL-HRCloud3-v1.1.5 found the stamps & the three documents made before the freeze, as in canon v5.1.5. SOP-005 says to stamp after it.
 - Option 1: stamp after the freeze, as written. Option 2: say teams may build on the stamp they're handed, & finish the three documents after the freeze, before the full suite. The chair's word of 12/11, to build on the stamp & test after the freeze, reads like option 2. The Owner & the Quality Manager decide.
 
-**D6. HRProtect's open decisions:** 13 from v0.0.9 & 11 from v0.0.8, none answered in its records since 12/05. Best settled before its sync resumes on the night of 12/18, so the Fable session doesn't spend quota waiting on them.
+**D6. HRProtect's open decisions:** 13 from v0.0.9 & 11 from v0.0.8. v1.0.0 shipped on 12/21, & the Clerk found no answer to them in its notes. Best settled before WO-0013's design, so the Fable session doesn't spend quota waiting on them.
 
 **D12. HRConvert2's open calls**, from its v4.4.5 to v4.4.7 status notes & its Model pipeline plan
 
@@ -44,11 +44,6 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 - Whether HRConvert2's changed copies of Engine documents take `ur` ([NCR-0020][NCR-0020] item 5).
 - Whether the fault list's version becomes a placeholder the planter fills, which ends an edit each release & changes T-HRCONVERT2-013.
 - Whether the rest of the never-audited dependencies get a fifth batch before the Q1 triage. Grep stays unaudited until then, by the chair's word of 12/11.
-
-**D8. RAR: licence it, or stop writing it** ([WO-0006][WO-0006]). Due before 2028-01-01.
-
-- The Purple Team's view changed on 12/12 ([MN-0005][MN-0005]), after reading HRConvert2's manifest. RAR is never installed or bundled, because its licence forbids redistribution, so an administrator installs it by hand & the licence is between that administrator & RARLAB. HonestRepair spends nothing.
-- So it now recommends option 2, keeping RAR, as long as the documentation tells an administrator that RAR is commercial & needs a licence after RARLAB's trial. No ruling yet.
 
 **D9. [MN-0001][MN-0001]'s #8, a schedule for the read-only brief.** Open again: the chair withdrew the line closing it before the Purple Team recorded his rulings ([MN-0005][MN-0005] item 3).
 
@@ -59,6 +54,7 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 
 ### Settled
 
+- **D8, ruled 12/21:** RAR stays optional & isn't ours to install. The chair, at 6:23 PM: our setup tells the user it's required, & the user installs it. [WO-0006][WO-0006] is CLOSED.
 - **D4, ruled 12/18** in [MN-0006][MN-0006]: dependency approvals, tool calibrations & claim clearances all come up on 1 January, & what's given on or after 1 November runs to 1 January of the year after next. Every calibration on the registers now expires 2028-01-01, & so do CLR-0001 & CLR-0002.
 - **D16, done:** HRConvert2 v4.4.7 passed ([REL-HRConvert2-v4.4.7][REL447]), was pushed on 12/12 & is tagged. [Purple_Team #60][PT60] is merged.
 - **D3, done:** canon v5.1.4 is tagged at `5b21cc6`, v5.1.4 with the release gate's workflow, & v5.1.5 at `5775f81`, pushed 12/18.
@@ -80,7 +76,8 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 - [x] Replace HRConvert2's Docker Hub description with the new README copy. Done by 12/19, & the claims [NCR-0029][NCR-0029] takes out are gone from it.
 - [x] Blender: see its dependency audit through to your approval. Approved at 12:43 AM on 12/19, with its decisions as written, & no memory figure changed.
 - [x] Tag HRConvert2 v4.4.8. Tagged by 12/21.
-- [ ] Canon v5.1.6's design freeze. Candidate 1, [WO-0010][WO-0010], is halted for it. [WO-0011][WO-0011], Small, for the Critical [NCR-0035][NCR-0035], isn't in it yet.
+- [x] Canon v5.1.6's design freeze. Frozen with [WO-0010][WO-0010] & [WO-0011][WO-0011] both in it, & v5.1.6 was pushed & tagged on 12/21, closing NCR-0033 & [NCR-0035][NCR-0035].
+- [ ] When the TUI is next, ask the Purple Team for its work order. It's in none yet, the kind of promise [MN-0009][MN-0009] found lost.
 - [ ] Decide the shipped Minimum Per Conversion Resources, 128 MiB as it stands. v4.4.8's notes leave it with you.
 - [x] HRCloud3 v1.1.5: your own test, the release pull request & the push. Pushed on 12/18 as HRCloud3 #18, the tree [REL-HRCloud3-v1.1.5][REL115] inspected, with no tag, as its approval section says.
 - [ ] Run HRConvert2's egress test on the dev machine, to close [NCR-0011][NCR-0011].
@@ -91,24 +88,23 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 
 By [SOP-004][SOP-004]. The chair rules.
 
-- **The limit on work in progress.** Canon v5.1.6 is being built, so canon starts no other build until it's released. HRConvert2, HRCloud3 & HRProtect may start theirs.
-- **1. Urgent.** [NCR-0035][NCR-0035], Critical, opened 12/21, is mended in HRProtect v1.0.0 & open in canon, by [WO-0011][WO-0011], Small. [NCR-0033][NCR-0033], Major & published, is open in canon alone, by WO-0010 in v5.1.6. [NCR-0025][NCR-0025], a WI-001 stub, waits on the chair. [NCR-0018][NCR-0018], Minor, is in HRConvert2's documents. [NCR-0004][NCR-0004] closed with HRProtect v1.0.0.
-- **2. Canon lag.** HRConvert2 carries canon v5.1.4, one behind. HRCloud3 & HRProtect are on v5.1.5.
+- **The limit on work in progress.** Canon v5.1.7 & HRConvert2 v4.4.9 are being built, side by side by MN-0009, so neither starts another until its own is released. HRCloud3 & HRProtect may start theirs.
+- **1. Urgent.** No Critical NCR is open: canon v5.1.6 closed NCR-0035 & [NCR-0033][NCR-0033] on 12/21. [NCR-0025][NCR-0025], a WI-001 stub, waits on the chair. [NCR-0018][NCR-0018], Minor, is in HRConvert2's documents.
+- **2. Canon lag.** HRConvert2 carries canon v5.1.4, two behind. HRCloud3 & HRProtect carry v5.1.5, one behind.
 - **3. Neglect.** ScanCore has no status notes, & nothing but the release gate's workflow has landed in it since 12/08.
 
-So: canon, for both urgent NCRs. v5.1.6 carries WO-0010, & WO-0011 is the chair's to place. HRProtect's next work stays on Fable ([WI-002][WI-002]).
+So: the chair's plan of MN-0009 stands, canon v5.1.7 & HRConvert2 v4.4.9 at once, then v5.1.8 & HRDyno. HRProtect's next work stays on Fable ([WI-002][WI-002]).
 
 ## Work by quota
 
 From Purple_Team's [work orders][WO] & open NCRs, sized for the quota in hand.
 
-- **Large:** Canon's pipeline fallback behaviour & the real-time monitor TUI, then its GUI applications. HRProtect's next security features, on Fable. Canon's reconciliation of the products' `ur` changes, which grows with each release. [WO-0007][WO-0007], in progress.
-- **Medium:** [WO-0001][WO-0001], a check for convention 22. [WO-0004][WO-0004], xorriso in place of Genisoimage & Syslinux Utils (D12).
-- **Small:** [WO-0005][WO-0005], 7-Zip proper. [WO-0008][WO-0008], one clock for approvals, Small to Medium. Canon's corrections for [NCR-0009][NCR-0009], [NCR-0012][NCR-0012], [NCR-0014][NCR-0014] & [NCR-0026][NCR-0026]. HRConvert2's for [NCR-0018][NCR-0018]; those for [NCR-0024][NCR-0024] & [NCR-0029][NCR-0029] are in v4.4.8. Canon's [WO-0009][WO-0009], a header template that claims no hardware.
+- **Large:** Canon v5.1.7: WO-0012, the reconciliation, with WO-0001 & what else the chair adds. HRConvert2 v4.4.9: WO-0015, the fallback. WO-0014, HRDyno, in four parts. HRProtect's WO-0013, a design to freeze first. [WO-0007][WO-0007], in progress, whose canon half is WO-0012. The real-time monitor TUI, with no order yet, then canon's GUI applications.
+- **Medium:** WO-0016, canon takes the fallback, with WO-0008 in v5.1.8. [WO-0004][WO-0004], xorriso in place of Genisoimage & Syslinux Utils (D12).
+- **Small:** [WO-0005][WO-0005], 7-Zip proper. [WO-0008][WO-0008], one clock for approvals, Small to Medium. Canon's corrections for [NCR-0009][NCR-0009] & [NCR-0012][NCR-0012]; those for [NCR-0014][NCR-0014] & [NCR-0026][NCR-0026] are WO-0012's. HRConvert2's for [NCR-0018][NCR-0018]; those for [NCR-0024][NCR-0024] & [NCR-0029][NCR-0029] are in v4.4.8. Canon's [WO-0009][WO-0009], a header template that claims no hardware.
 
 ## Blocked
 
-- [WO-0006][WO-0006] waits on the chair (D8).
 - [NCR-0011][NCR-0011] waits on the egress test on a real host.
 - [NCR-0027][NCR-0027] waits on the Purple Team's check of the chair's comment & of branch protection (D14).
 - [NCR-0025][NCR-0025] waits on the chair's decision to release it. Its stub lists every exposed product as fixed.
@@ -119,7 +115,8 @@ From Purple_Team's [work orders][WO] & open NCRs, sized for the quota in hand.
 - **12/18:** HRCloud3 v1.1.5 pushed, untagged. HRConvert2 v4.4.8 finishing development, its dependency audit under way. HRProtect's sync under way, with a real-time monitor TUI to follow.
 - **12/19:** HRConvert2 v4.4.8 held by [HOLD-0005][HOLD-0005], then on re-inspection by HOLD-0006, & passed at 10:17 PM ([Purple_Team #80][PT80]), & was pushed at 11:38 PM. NCR-0030 closed ([Purple_Team #81][PT81]). The real-time monitor TUI moves to canon, & HRProtect's next work is security features.
 - **12/20:** HRProtect v1.0.0 in final inspection, from the Purple Team QM's prompt. HRConvert2 v4.4.8 waits on its tag.
-- **12/21:** HRProtect v1.0.0 passed, pushed as HRProtect #9 & tagged. WO-0003 done & NCR-0004 closed. HRConvert2 v4.4.8 tagged. NCR-0035, Critical, opened. Canon v5.1.6 at candidate 1, for NCR-0033, halted for the design freeze.
+- **12/21:** HRProtect v1.0.0 passed, pushed as HRProtect #9 & tagged. WO-0003 done & NCR-0004 closed. HRConvert2 v4.4.8 tagged. NCR-0035, Critical, opened. Canon v5.1.6 passed, & was pushed & tagged at 5:51 PM with WO-0010 & WO-0011, closing NCR-0033 & NCR-0035. SOP-008 effective. MN-0009 lays out canon's next two versions, HRConvert2's fallback & HRDyno. Canon v5.1.7 & HRConvert2 v4.4.9 under way.
+- **From 12/22:** the chair's sprint over the next few days: v5.1.8 & v4.4.9 packed, Purple_Team's work caught up, & HRDyno made.
 - **By 12/31:** HRProtect's sync pushed, so its users have the renewals.
 - **2027-01-01:** 2026's dependency approvals lapse wherever they haven't been renewed, & so does every tool calibration given in 2026 (D4).
 - **Q1 2027:** triage the never-audited dependencies, parsers of untrusted input first, as [WO-0003][WO-0003] lays out.
@@ -142,7 +139,6 @@ Drift the Clerk noticed in Purple_Team's records. The chair routes it, or doesn'
 [WO-0006]: https://github.com/zelon88/Purple_Team/blob/HEAD/WORK_ORDERS/WO-0006_RAR_DECISION.md
 [WO-0007]: https://github.com/zelon88/Purple_Team/blob/HEAD/WORK_ORDERS/WO-0007_MODEL_PIPELINE_WITHOUT_MESHLAB.md
 [WO-0008]: https://github.com/zelon88/Purple_Team/blob/HEAD/WORK_ORDERS/WO-0008_APPROVAL_EXPIRY_AND_TIME.md
-[NCR-0004]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/NCR/NCR-0004.md
 [NCR-0006]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/NCR/NCR-0006.md
 [NCR-0009]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/NCR/NCR-0009.md
 [NCR-0011]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/NCR/NCR-0011.md
@@ -161,7 +157,6 @@ Drift the Clerk noticed in Purple_Team's records. The chair routes it, or doesn'
 [NCR-0029]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/NCR/NCR-0029.md
 [NCR-0031]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/NCR/NCR-0031.md
 [REL115]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/RELEASES/REL-HRCloud3-v1.1.5.md
-[REL448]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/RELEASES/REL-HRConvert2-v4.4.8.md
 [HOLD-0005]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/HOLDS/HOLD-0005.md
 [CLR1]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/CLEARANCES/CLR-0001.md
 [CLR2]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/CLEARANCES/CLR-0002.md
@@ -181,6 +176,12 @@ Drift the Clerk noticed in Purple_Team's records. The chair routes it, or doesn'
 [NCR-0035]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/NCR/NCR-0035.md
 [WO-0010]: https://github.com/zelon88/Purple_Team/blob/HEAD/WORK_ORDERS/WO-0010_MODEL_PIPELINE_GATE.md
 [WO-0011]: https://github.com/zelon88/Purple_Team/blob/HEAD/WORK_ORDERS/WO-0011_ROOT_SANDBOX_PROC_SYS.md
+[WO-0012]: https://github.com/zelon88/Purple_Team/blob/HEAD/WORK_ORDERS/WO-0012_CANON_KIT_MATCHES_ITS_APPROVALS.md
+[WO-0013]: https://github.com/zelon88/Purple_Team/blob/HEAD/WORK_ORDERS/WO-0013_NO_SCANNER_SANDBOX_AS_ROOT.md
+[WO-0014]: https://github.com/zelon88/Purple_Team/blob/HEAD/WORK_ORDERS/WO-0014_HRDYNO.md
+[WO-0015]: https://github.com/zelon88/Purple_Team/blob/HEAD/WORK_ORDERS/WO-0015_PIPELINE_FALLBACK.md
+[WO-0016]: https://github.com/zelon88/Purple_Team/blob/HEAD/WORK_ORDERS/WO-0016_CANON_TAKES_THE_FALLBACK.md
+[MN-0009]: https://github.com/zelon88/Purple_Team/blob/HEAD/MEETINGS/MN-0009.md
 [RELHRP100]: https://github.com/zelon88/Purple_Team/blob/HEAD/RECORDS/RELEASES/REL-HRProtect-v1.0.0.md
 [HRC188]: https://github.com/zelon88/HRConvert2/pull/188
 [SOP-004]: https://github.com/zelon88/Purple_Team/blob/HEAD/SOP/SOP-004_ORCHESTRATION.md
