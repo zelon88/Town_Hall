@@ -100,7 +100,7 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 - [ ] Run HRConvert2's egress test on the dev machine, to close [NCR-0011][NCR-0011].
 - [ ] For next time, if you want inspections on API credits: ask the Purple Team for the launcher, since it's QC's machinery. The Clerk's notes are in the journal of 12/19.
 - [ ] On a real host, confirm that `-u` from v5.1.4 adds `--Sign In Upload Pass Window--` by itself, as canon v5.1.5's status note asks.
-- [ ] Merge [Purple_Team #132][PT132]: the Quality Manager's replacement, NCR-0084, CAPA-0006, AUD-0004, QM-001's row & WI-002's probation.
+- [ ] Merge [Purple_Team #132][PT132]: the Quality Manager's replacement, NCR-0084, CAPA-0006, AUD-0005, QM-001's row & WI-002's probation.
 - [ ] Merge Purple_Team #130 & #131 when you choose. Nothing holds them.
 - [ ] If you want its account, ask the Opus 5.6 chat for evidence.txt before it changes model. The prompt is in the journal of 12/24.
 
