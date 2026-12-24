@@ -14,7 +14,7 @@ Last swept 2026-12-23, early morning, from Purple_Team at `a3b67a8`, each produc
 | HRProtect | v1.0.0, pushed 12/21 as HRProtect #9 | v1.0.0 | v5.1.5 | v1.0.0 passed under [REL-HRProtect-v1.0.0][RELHRP100]. Begun at 2:14 AM on 12/23, on Fable, with nearly all the week's remaining quota for the next 11 hours, by the chair's word: v1.0.1, its sync to canon v5.1.7 with the small items the Quality Manager lists, then v1.1.0, the features, in stages that can stop anywhere. [WO-0013][WO-0013], no scanner's sandbox running as root, is a design for the chair to freeze first. More security features, on Fable, by the chair's word of 12/19. The real-time monitor TUI went to canon. |
 | ScanCore | Not read | v2.0.0 | n/a | No status notes in the Project. Since 12/08, only the release gate's workflow has landed. |
 
-**The Quality Manager's chair:** from 12:51 AM on 12/24, this chat, Opus 5.5, as interim, by the chair's word. MN-0014 & the rest are in [Purple_Team #132][PT132]. At 2:51 AM he named it a task for a permanent Quality Manager, who gets its first round to settle in. The takeover prompt is in the journal of 12/24. The Clerk's notes here stay non-binding.
+**The Quality Manager's chair:** from 12:51 AM on 12/24, this chat, Opus 5.5, as interim, by the chair's word. MN-0014 & the rest are in [Purple_Team #132][PT132]. At 2:51 AM he named it a task for a permanent Quality Manager, who gets its first round to settle in, & at 3:24 AM he relieved the interim. The takeover prompt is in the journal of 12/24. The Clerk's notes here stay non-binding.
 
 ## The 2027-01-01 deadline
 
@@ -100,10 +100,10 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 - [ ] Run HRConvert2's egress test on the dev machine, to close [NCR-0011][NCR-0011].
 - [ ] For next time, if you want inspections on API credits: ask the Purple Team for the launcher, since it's QC's machinery. The Clerk's notes are in the journal of 12/19.
 - [ ] On a real host, confirm that `-u` from v5.1.4 adds `--Sign In Upload Pass Window--` by itself, as canon v5.1.5's status note asks.
-- [ ] Merge [Purple_Team #132][PT132]: the Quality Manager's replacement, NCR-0084, CAPA-0006, AUD-0005, QM-001's row & WI-002's probation.
+- [x] [Purple_Team #132][PT132], merged: the Quality Manager's replacement, NCR-0084, CAPA-0006, AUD-0005, QM-001's row & WI-002's probation.
 - [ ] Merge Purple_Team #130 & #131 when you choose. Nothing holds them.
 - [x] The Opus 5.6 chat's account. Sent as a document at 2:39 AM on 12/24, & filed with the audit.
-- [ ] Merge [Purple_Team #133][PT133], then start the permanent Quality Manager's chat with the takeover prompt in the journal of 12/24.
+- [x] [Purple_Team #133][PT133], merged, & the permanent Quality Manager's chat started with the takeover prompt in the journal of 12/24.
 
 ## The short straw, as the Clerk reads it
 
