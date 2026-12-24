@@ -2,17 +2,19 @@
 
 Non-binding. Kept by the Clerk, & the chair may strike anything.
 
-Last swept 2026-12-23, early morning, from Purple_Team at `a3b67a8`, each product's default branch & tags, & the latest status notes. Purple_Team's records are linked here, not restated.
+Last swept 2026-12-23, early morning, from Purple_Team at `a3b67a8`, each product's default branch & tags, & the latest status notes. On 12/24 at 1 AM, only canon's next version & the Quality Manager's chair were brought up to date. Purple_Team's records are linked here, not restated.
 
 ## Where things stand
 
 | Product | Default branch | Newest tag | Canon it carries | Next |
 | :--- | :--- | :--- | :--- | :--- |
-| HRProprietary | v5.1.7, pushed 12/23 | v5.1.7 | Is canon | v5.1.8, being built: [WO-0021][WO-0021], canon's next version with HRDyno's part 1 & what has built up, [WO-0016][WO-0016], the fallback HRConvert2 built, & [WO-0008][WO-0008], by [MN-0009][MN-0009]. [WO-0014][WO-0014], HRDyno, is built in a chat of its own & waits on v5.1.8, its code in canon's repository. The real-time monitor TUI, moved here from HRProtect by the chair's word of 12/19, is [WO-0017][WO-0017], the looking glass, in five items, the first worth having alone. Then GUI applications. |
+| HRProprietary | v5.1.7, pushed 12/23 | v5.1.7 | Is canon | v5.2.1, by the chair's order at 11:27 PM on 12/23: v5.1.8 & what was built for a v5.1.9, as one version, tested once & inspected once. Its final is built. v5.1.8 carried [WO-0021][WO-0021], canon's next version with HRDyno's part 1 & what has built up, [WO-0016][WO-0016], the fallback HRConvert2 built, & [WO-0008][WO-0008], by [MN-0009][MN-0009]. [WO-0014][WO-0014], HRDyno, is built in a chat of its own & waits on v5.2.1, its code in canon's repository. The real-time monitor TUI, moved here from HRProtect by the chair's word of 12/19, is [WO-0017][WO-0017], the looking glass, in five items, the first worth having alone. Then GUI applications. |
 | HRConvert2 | v4.4.9, pushed 12/23 | v4.4.9 | v5.1.4 | Its next version is [WO-0022][WO-0022], what v4.4.9 left, with [WO-0020][WO-0020]'s correction of NCR-0069, which v4.4.9 carries by the chair's concession. Canon's Authentication Core at its next sync. |
 | HRCloud3 | v1.1.6, pushed 12/23 | v1.1.6 | v5.1.5 | Its next version is [WO-0023][WO-0023], its canon sync & what v1.1.6 left. Compression & encryption nearly done, & the admin, settings & app pages work. No pipelines yet. |
 | HRProtect | v1.0.0, pushed 12/21 as HRProtect #9 | v1.0.0 | v5.1.5 | v1.0.0 passed under [REL-HRProtect-v1.0.0][RELHRP100]. Begun at 2:14 AM on 12/23, on Fable, with nearly all the week's remaining quota for the next 11 hours, by the chair's word: v1.0.1, its sync to canon v5.1.7 with the small items the Quality Manager lists, then v1.1.0, the features, in stages that can stop anywhere. [WO-0013][WO-0013], no scanner's sandbox running as root, is a design for the chair to freeze first. More security features, on Fable, by the chair's word of 12/19. The real-time monitor TUI went to canon. |
 | ScanCore | Not read | v2.0.0 | n/a | No status notes in the Project. Since 12/08, only the release gate's workflow has landed. |
+
+**The Quality Manager's chair:** from 12:51 AM on 12/24, this chat, Opus 5.5, as interim, by the chair's word. MN-0014 & the rest are in [Purple_Team #132][PT132]. The Clerk's notes here stay non-binding.
 
 ## The 2027-01-01 deadline
 
@@ -98,6 +100,9 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 - [ ] Run HRConvert2's egress test on the dev machine, to close [NCR-0011][NCR-0011].
 - [ ] For next time, if you want inspections on API credits: ask the Purple Team for the launcher, since it's QC's machinery. The Clerk's notes are in the journal of 12/19.
 - [ ] On a real host, confirm that `-u` from v5.1.4 adds `--Sign In Upload Pass Window--` by itself, as canon v5.1.5's status note asks.
+- [ ] Merge [Purple_Team #132][PT132]: the Quality Manager's replacement, NCR-0084, CAPA-0006, AUD-0005, QM-001's row & WI-002's probation.
+- [ ] Merge Purple_Team #130 & #131 when you choose. Nothing holds them.
+- [ ] If you want its account, ask the Opus 5.6 chat for evidence.txt before it changes model. The prompt is in the journal of 12/24.
 
 ## The short straw, as the Clerk reads it
 
@@ -149,6 +154,7 @@ Drift the Clerk noticed in Purple_Team's records. The chair routes it, or doesn'
 - Nothing outstanding. [MN-0005][MN-0005] corrected all six items listed here on 12/12.
 
 [risk]: https://github.com/zelon88/Purple_Team/blob/HEAD/REGISTERS/RISK_REGISTER.md
+[PT132]: https://github.com/zelon88/Purple_Team/pull/132
 [WO]: https://github.com/zelon88/Purple_Team/tree/HEAD/WORK_ORDERS
 [WO-0003]: https://github.com/zelon88/Purple_Team/blob/HEAD/WORK_ORDERS/WO-0003_APPROVAL_RENEWAL_2027.md
 [WO-0004]: https://github.com/zelon88/Purple_Team/blob/HEAD/WORK_ORDERS/WO-0004_REPLACE_GENISOIMAGE_SYSLINUX.md
