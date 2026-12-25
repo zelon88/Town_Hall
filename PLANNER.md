@@ -16,6 +16,8 @@ Last swept 2026-12-23, early morning, from Purple_Team at `a3b67a8`, each produc
 
 **The Quality Manager's chair:** from 12:51 AM on 12/24, this chat, Opus 5.5, as interim, by the chair's word. MN-0014 & the rest are in [Purple_Team #132][PT132]. At 2:51 AM he named it a task for a permanent Quality Manager, who gets its first round to settle in, & at 3:24 AM he relieved the interim. The takeover prompt is in the journal of 12/24. The Clerk's notes here stay non-binding.
 
+**12/25, the chair's word:** the audit's final stage has wrapped, & the seven security faults of our own that were told to no one are documented. "Continuing this investigation at this time provides little measurable value to users. Releasing software does." The SOP gaps close after the CAPA, audits, holds & releases are wrapped up. The journal of 12/25 has the rest.
+
 ## The 2027-01-01 deadline
 
 Every dependency approval given in 2026 lapses on 2027-01-01 ([R-001][risk]). Canon v5.1.4 carries the renewals, [WO-0003][WO-0003]'s batches A to D. WO-0003 is done when the products have taken them & R-001 is closed.
