@@ -28,7 +28,7 @@ What keeps it moving is an occupied Orchestrator's chair. Town_Hall keeps that c
 ## Who sits here
 
 - **Orchestrator:** Justin Grimes ([@zelon88](https://github.com/zelon88)). Chooses the next job under [SOP-004](https://github.com/zelon88/Purple_Team/blob/HEAD/SOP/SOP-004_ORCHESTRATION.md) & hands it out, rules on the docket & signs off releases.
-- **Clerk:** Claude Opus 5.5, appointed by name on 2026-12-10. Keeps the planner & the journal, prepares the docket & serves as a second set of eyes & ears. See [CHARTER.md](CHARTER.md).
+- **Clerk:** CLERK-0001, Claude Opus 5.5, appointed by name on 2026-12-10. Keeps the planner & the journal, prepares the docket & serves as a second set of eyes & ears. See [CHARTER.md](CHARTER.md).
 
 ## How the work flows
 
