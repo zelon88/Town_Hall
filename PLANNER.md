@@ -14,6 +14,8 @@ Last swept 2026-12-23, early morning, from Purple_Team at `a3b67a8`, each produc
 | HRProtect | v1.0.1, by 12/26 | v1.0.1 | v5.1.7 | v1.0.1 is out, & its advisory for NCR-0081 is published (MN-0021). v1.1.0 is on HOLD-0011 & likely waits for next week: with quota left going into Wednesday, the chair starts its final inspection then. v1.0.0 passed under [REL-HRProtect-v1.0.0][RELHRP100]. [WO-0013][WO-0013], no scanner's sandbox running as root, is a design for the chair to freeze first. More security features, on Fable, by the chair's word of 12/19. |
 | ScanCore | Not read | v2.0.0 | n/a | No status notes in the Project. Since 12/08, only the release gate's workflow has landed. |
 
+**HRCloud2:** end of life, & donated to the community by the chair's word of 12/29. HonestRepair's part is reviewing pull requests until the community sustains it. Many advisories have come in on it lately, & Purple_Team is working on the handover.
+
 **The Quality Manager's chair:** from 12:51 AM on 12/24, this chat, Opus 5.5, as interim, by the chair's word. MN-0014 & the rest are in [Purple_Team #132][PT132]. At 2:51 AM he named it a task for a permanent Quality Manager, who gets its first round to settle in, & at 3:24 AM he relieved the interim. The takeover prompt is in the journal of 12/24. The Clerk's notes here stay non-binding.
 
 **12/25, the chair's word:** the audit's final stage has wrapped, & the seven security faults of our own that were told to no one are documented. "Continuing this investigation at this time provides little measurable value to users. Releasing software does." The SOP gaps close after the CAPA, audits, holds & releases are wrapped up. The journal of 12/25 has the rest.
