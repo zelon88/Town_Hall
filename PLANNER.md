@@ -2,14 +2,14 @@
 
 Non-binding. Kept by the Clerk, & the chair may strike anything.
 
-Last swept 2026-12-23, early morning, from Purple_Team at `a3b67a8`, each product's default branch & tags, & the latest status notes. On 12/24 at 1 AM, only canon's next version & the Quality Manager's chair were brought up to date. On 12/26 at 2 AM, the releases, holds & advisories were, from the chair's word, the products' tags & Purple_Team at `a6c5dcb`. Purple_Team's records are linked here, not restated.
+Last swept 2026-12-23, early morning, from Purple_Team at `a3b67a8`, each product's default branch & tags, & the latest status notes. On 12/24 at 1 AM, only canon's next version & the Quality Manager's chair were brought up to date. On 12/29 at 4 AM, HRConvert2's line & Purple_Team's next build were, from the chair's word, the tags & Purple_Team at `7053245`. On 12/26 at 2 AM, the releases, holds & advisories were, from the chair's word, the products' tags & Purple_Team at `a6c5dcb`. Purple_Team's records are linked here, not restated.
 
 ## Where things stand
 
 | Product | Default branch | Newest tag | Canon it carries | Next |
 | :--- | :--- | :--- | :--- | :--- |
 | HRProprietary | v5.2.1, by 12/26 | v5.2.1 | Is canon | v5.2.1 is out: v5.1.8 & what was built for a v5.1.9, as one version, by the chair's order at 11:27 PM on 12/23. HOLD-0012 was released by correction, & its advisory for NCR-0073 is published (MN-0021). v5.1.8 carried [WO-0021][WO-0021], canon's next version with HRDyno's part 1 & what has built up, [WO-0016][WO-0016], the fallback HRConvert2 built, & [WO-0008][WO-0008], by [MN-0009][MN-0009]. [WO-0014][WO-0014], HRDyno, is built in a chat of its own & waited on v5.2.1, its code in canon's repository. The real-time monitor TUI, moved here from HRProtect by the chair's word of 12/19, is [WO-0017][WO-0017], the looking glass, in five items, the first worth having alone. Then GUI applications. |
-| HRConvert2 | v4.4.9, pushed 12/23 | v4.4.9 | v5.1.4 | v4.5.0 is in work, & on HOLD-0013. Its advisory for NCR-0073 is published (MN-0021). It is [WO-0022][WO-0022], what v4.4.9 left, with [WO-0020][WO-0020]'s correction of NCR-0069, which v4.4.9 carries by the chair's concession. Canon's Authentication Core at its next sync. |
+| HRConvert2 | v4.5.0, by 12/29 | v4.5.0 | See REL-HRConvert2-v4.5.0 | v4.5.1 is in work, by the first product team under SOP-009 (MN-0023, WO-0026). v4.5.0 passed (REL-HRConvert2-v4.5.0), its hold was released by correction, & its advisory for NCR-0073 is published (MN-0021). v4.5.0 was [WO-0022][WO-0022], what v4.4.9 left, with [WO-0020][WO-0020]'s correction of NCR-0069. Canon's Authentication Core at its next sync. |
 | HRCloud3 | v1.1.6, pushed 12/23 | v1.1.6 | v5.1.5 | Out next after HRConvert2, by the chair's word of 12/26. Its next version is [WO-0023][WO-0023], its canon sync & what v1.1.6 left. Compression & encryption nearly done, & the admin, settings & app pages work. No pipelines yet. |
 | HRProtect | v1.0.1, by 12/26 | v1.0.1 | v5.1.7 | v1.0.1 is out, & its advisory for NCR-0081 is published (MN-0021). v1.1.0 is on HOLD-0011 & likely waits for next week: with quota left going into Wednesday, the chair starts its final inspection then. v1.0.0 passed under [REL-HRProtect-v1.0.0][RELHRP100]. [WO-0013][WO-0013], no scanner's sandbox running as root, is a design for the chair to freeze first. More security features, on Fable, by the chair's word of 12/19. |
 | ScanCore | Not read | v2.0.0 | n/a | No status notes in the Project. Since 12/08, only the release gate's workflow has landed. |
@@ -18,7 +18,7 @@ Last swept 2026-12-23, early morning, from Purple_Team at `a3b67a8`, each produc
 
 **12/25, the chair's word:** the audit's final stage has wrapped, & the seven security faults of our own that were told to no one are documented. "Continuing this investigation at this time provides little measurable value to users. Releasing software does." The SOP gaps close after the CAPA, audits, holds & releases are wrapped up. The journal of 12/25 has the rest.
 
-**12/26, next for Purple_Team,** once HRConvert2 & HRCloud3 are off hold & released: some form of code signing, chat identities (ASP-0016), & product teams split into roles with narrower scope & separation of duties. The Clerk's number, CLERK-0001, goes into Purple_Team then, with identities for the other persistent chats.
+**12/26, next for Purple_Team,** once HRConvert2 & HRCloud3 are off hold & released: some form of code signing, chat identities (ASP-0016), & product teams split into roles with narrower scope & separation of duties. The Clerk's number, CLERK-0001, goes into Purple_Team then, with identities for the other persistent chats. **On 12/29 the chair reconsidered the signing,** in favor of declared & recorded identities: keys handed to agents inside one Claude Project are no defense against model collision or sandbagging. The model & chair register, REG-006, is drafted, with SOP-009 & SOP-010.
 
 ## The 2027-01-01 deadline
 
