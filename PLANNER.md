@@ -14,7 +14,7 @@ Last swept 2026-12-23, early morning, from Purple_Team at `a3b67a8`, each produc
 | HRProtect | v1.0.1, by 12/26 | v1.0.1 | v5.1.7 | v1.0.1 is out, & its advisory for NCR-0081 is published (MN-0021). v1.1.0 is on HOLD-0011 & likely waits for next week: with quota left going into Wednesday, the chair starts its final inspection then. v1.0.0 passed under [REL-HRProtect-v1.0.0][RELHRP100]. [WO-0013][WO-0013], no scanner's sandbox running as root, is a design for the chair to freeze first. More security features, on Fable, by the chair's word of 12/19. |
 | ScanCore | Not read | v2.0.0 | n/a | No status notes in the Project. Since 12/08, only the release gate's workflow has landed. |
 
-**HRCloud2:** end of life, & donated to the community by the chair's word of 12/29. HonestRepair's part is reviewing pull requests until the community sustains it. Many advisories have come in on it lately, & Purple_Team is working on the handover.
+**HRCloud2:** end of life, & donated to the community by the chair's word of 12/29. HonestRepair's part is reviewing pull requests until the community sustains it. Many advisories have come in on it lately. Its README & `.github/SECURITY.md` now say so: no fix comes from HonestRepair; a report is published on a date agreed with its reporter; a fix offered as a pull request is reviewed line by line; & the maintainer reviews pull requests until it has a home in the community, & no later than 2027-06-30, when the repository is archived.
 
 **The Quality Manager's chair:** from 12:51 AM on 12/24, this chat, Opus 5.5, as interim, by the chair's word. MN-0014 & the rest are in [Purple_Team #132][PT132]. At 2:51 AM he named it a task for a permanent Quality Manager, who gets its first round to settle in, & at 3:24 AM he relieved the interim. The takeover prompt is in the journal of 12/24. The Clerk's notes here stay non-binding.
 
@@ -150,6 +150,7 @@ From Purple_Team's [work orders][WO] & open NCRs, sized for the quota in hand.
 - **By 12/31:** HRProtect's sync pushed, so its users have the renewals.
 - **2027-01-01:** 2026's dependency approvals lapse wherever they haven't been renewed, & so does every tool calibration given in 2026 (D4).
 - **Q1 2027:** triage the never-audited dependencies, parsers of untrusted input first, as [WO-0003][WO-0003] lays out.
+- **By 2027-06-30:** HRCloud2 finds a home in the community, or its repository is archived, by its README.
 - **Before 2028-01-01:** [WO-0004][WO-0004], [WO-0005][WO-0005] & [WO-0006][WO-0006].
 - **Every two weeks or so:** the planning document, & a quality pass from each product that reads one component by hand ([SOP-006][SOP-006]). No management review is recorded yet, so the next planning document makes MR-0001.
 - **Each release:** the three documents, the chair's approval line, inspection under WI-003, & the chair's own test before pushing. Before merging, the release pull request's Owner acceptance, in the chair's own words, & its Tag section, written in the description, not in comments, since the release gate reads only the description ([NCR-0027][NCR-0027]).
