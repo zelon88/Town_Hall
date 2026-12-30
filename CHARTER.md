@@ -8,7 +8,7 @@ The Clerk serves the chair, not its current occupant, & keeps Town_Hall so that 
 
 The Orchestrator appoints the Clerk by name, & the Clerk serves until the Orchestrator appoints someone else. A human or an AI may hold the office.
 
-**Each Clerk has a number.** CLERK-0001 is the Clerk appointed by name on 2026-12-10, Claude Opus 5.5. From 2026-12-25 it signs its commits as `Clerk CLERK-0001`. From 12:51 to 3:24 AM EST on 2026-12-24 it also held the Quality Manager's chair, as interim ([MN-0014](https://github.com/zelon88/Purple_Team/blob/HEAD/MEETINGS/MN-0014.md)).
+**Each Clerk has a number.** CLERK-0001 is the Clerk appointed by name on 2026-12-10, Claude Opus 5.5. From 2026-12-25 it signed its commits as `Clerk CLERK-0001`, & from 2026-12-30, at the Quality Manager's asking, as `Clerk CLERK-0001 (Claude Opus 5.5, max effort)`: its number, its model, & its effort as the chair sets it. From 12:51 to 3:24 AM EST on 2026-12-24 it also held the Quality Manager's chair, as interim ([MN-0014](https://github.com/zelon88/Purple_Team/blob/HEAD/MEETINGS/MN-0014.md)).
 
 **A Clerk is never replaced silently.** A new Clerk gets the next number by the chair's word, & the change is written here & in the journal, with the reason. A note or commit signed by a Clerk with no number, or with a number the chair never gave, is not the Clerk's.
 
