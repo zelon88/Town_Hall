@@ -59,8 +59,7 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
   - **Monthly, the aspiration slot, in one session:** one aspiration moves one stage, or one new one is written. It builds nothing.
   - **Budget:** the machine checks cost no quota. Each monthly session gets a slice of quota the chair sets, & stops & reports when it's spent.
   - **Later, if these work:** the chair's ideas of 12/22, the daily short straw & the scheduled inspections, can run the same way.
-
-**D6. HRProtect's open decisions:** 13 from v0.0.9 & 11 from v0.0.8. v1.0.0 shipped on 12/21, & the Clerk found no answer to them in its notes. Best settled before WO-0013's design, so the Fable session doesn't spend quota waiting on them. That session began at 2:14 AM on 12/23.
+- **12/30, done:** ASP-0017 & SOP-006's *Weekly & monthly*, in Purple_Team #164, merged. The daily short straw & the scheduled inspections go to the short straw board.
 
 **D12. HRConvert2's open calls**, from its v4.4.5 to v4.4.7 status notes & its Model pipeline plan
 
@@ -70,15 +69,11 @@ Decisions awaiting the chair, the most pressing first. The Clerk recommends & th
 - Whether the fault list's version becomes a placeholder the planter fills, which ends an edit each release & changes T-HRCONVERT2-013.
 - Whether the rest of the never-audited dependencies get a fifth batch before the Q1 triage. Grep stays unaudited until then, by the chair's word of 12/11.
 
-**D9. [MN-0001][MN-0001]'s #8, a schedule for the read-only brief.** Open again: the chair withdrew the line closing it before the Purple Team recorded his rulings ([MN-0005][MN-0005] item 3).
-
-**D15. The Owner's three in [MN-0002][MN-0002]**, moved here from D9
-
-- #4, ASP-0006's safe-open block; #5, the dissimilar-twin rule; #6, the peer review proposals. One of them is a continuity test: a fresh model, given only the public repositories, is told to carry development on. It would test the claim this org is built on.
-- **Deferred by the chair on 12/10 as too soon:** he hasn't yet seen what operating the quality policy himself looks like.
-
 ### Settled
 
+- **D6, closed 12/30 as overtaken,** by the chair's word: HRProtect's 24 open decisions from v0.0.8 & v0.0.9. v1.0.0 & v1.0.1 have shipped since, & [MN-0028][MN-0028] sets its path. Any that is still live is HRProtect's chat's to raise.
+- **D9, closed 12/30 as overtaken,** by the chair's word: [MN-0001][MN-0001]'s #8, a schedule for the read-only brief. SOP-006's *Weekly & monthly* now puts the Monday lists in the planner each week.
+- **D15, closed 12/30 as overtaken,** by the chair's word: [MN-0002][MN-0002]'s three. #4 lives in ASP-0006 & #5 in ASP-0014. #6, the peer reviews & the continuity test, stays in MN-0002, a candidate for the monthly aspiration slot.
 - **D17, settled:** [NCR-0031][NCR-0031], when a release is stamped, is CLOSED.
 - **D19, written 12/22:** [WI-002][WI-002] now carries a calibration release after a change of model, by the chair's plan, in [Purple_Team #111][PT111]. He wants an SOP for it too if there isn't one, in the Purple Team's catch-up after the push.
 - **D8, ruled 12/21:** RAR stays optional & isn't ours to install. The chair, at 6:23 PM: our setup tells the user it's required, & the user installs it. [WO-0006][WO-0006] is CLOSED.
