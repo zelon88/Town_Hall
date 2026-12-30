@@ -149,6 +149,7 @@ From Purple_Team's [work orders][WO] & open NCRs, sized for the quota in hand.
 - **After the push:** the Purple Team catches up its documents, NCRs, aspirations & records, consistently across them all, with an SOP for the model upgrade procedure if there isn't one. Then it builds the inspection environment once, for every Inspector, by the chair's word of 12/23.
 - **By 12/31:** HRProtect's sync pushed, so its users have the renewals.
 - **2027-01-01:** 2026's dependency approvals lapse wherever they haven't been renewed, & so does every tool calibration given in 2026 (D4).
+- **2027-01-11, 01-12 & 01-13:** HRCloud2's advisories are published on the dates agreed with their reporters, & a CVE is requested for each, by the chair's reminders at 9 AM each day.
 - **Q1 2027:** triage the never-audited dependencies, parsers of untrusted input first, as [WO-0003][WO-0003] lays out.
 - **By 2027-06-30:** HRCloud2 finds a home in the community, or its repository is archived, by its README.
 - **Before 2028-01-01:** [WO-0004][WO-0004], [WO-0005][WO-0005] & [WO-0006][WO-0006].
